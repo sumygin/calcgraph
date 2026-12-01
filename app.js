@@ -125,7 +125,7 @@ function mountLab(fig){const spec=LABS[fig.dataset.lab];if(!spec){console.error(
 function play(s,k,to,step,redraw,sync,ms=60){if(s._t){clearInterval(s._t);s._t=0;return;}if(s[k]>=to)s[k]=0;s._t=setInterval(()=>{s[k]=Math.min(to,+(s[k]+step).toFixed(6));sync();redraw();if(s[k]>=to){clearInterval(s._t);s._t=0;}},ms);}
 
 /* ---- router ---- */
-function showRoute(){let id=(location.hash||'#home').slice(1);let sec=document.getElementById('ch-'+id);if(!sec){id='home';sec=document.getElementById('ch-home');}
+function showRoute(){let [id,sub]=(location.hash||'#home').slice(1).split('/');let sec=document.getElementById('ch-'+id);if(!sec){id='home';sec=document.getElementById('ch-home');}
   $$('.ch').forEach(x=>{x.hidden=x!==sec;});$$('.rail a.n').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
   const on=$('.rail a.n.on');if(on&&on.scrollIntoView&&window.innerWidth<=820)on.scrollIntoView({inline:'center',block:'nearest'});
   if(!sec._done){sec._done=1;
@@ -133,9 +133,10 @@ function showRoute(){let id=(location.hash||'#home').slice(1);let sec=document.g
     const hs=$$('h3',sec);if(hs.length>2){const t=document.createElement('ul');t.className='toc';hs.forEach(h=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=h.firstChild.textContent.trim();b.onclick=()=>h.scrollIntoView({block:'start'});li.appendChild(b);t.appendChild(li);});const hd=$('header',sec);hd&&hd.after(t);}
     const all=$$('.ch'),i=all.indexOf(sec),pg=document.createElement('nav');pg.className='pager';const lk=(s,pre)=>s?`<a href="#${s.id.slice(3)}">${pre}${s.dataset.t}</a>`:'<span></span>';
     pg.innerHTML=lk(all[i-1],'← ')+lk(all[i+1],'Next: ');sec.appendChild(pg);
-    $$('.lab',sec).forEach(mountLab);
+    $$('.lab',sec).forEach(mountLab);mountWorked(sec);$$('.drill',sec).forEach(mountDrill);
   }else $$('.lab',sec).forEach(f=>f._redraw&&f._redraw());
-  window.scrollTo(0,0);}
+  const tgt=sub&&document.getElementById(sub);
+  if(tgt&&sec.contains(tgt))setTimeout(()=>tgt.scrollIntoView({block:'start',behavior:'instant'}),0);else window.scrollTo(0,0);}
 function redrawAll(){readColors();const sec=$('.ch:not([hidden])');sec&&$$('.lab',sec).forEach(f=>f._redraw&&f._redraw());}
 function boot(){readColors();showRoute();window.addEventListener('hashchange',showRoute);
   let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(redrawAll,120);});

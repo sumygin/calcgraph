@@ -27,7 +27,7 @@
     <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
   </button>
 </header>
-<div class="shell"><nav class="rail" aria-label="Chapters"><p class="sub">Interactive lecture notes</p><a class="n" href="#home"><i></i>Start here</a><h6>Before the course</h6><a class="n" href="#why"><i>2</i>Why calculus?</a><h6>Part I · Preliminaries</h6><a class="n" href="#sets"><i>3</i>Sets</a><a class="n" href="#proofs"><i>4</i>Proofs</a><h6>Part II · Foundations of analysis</h6><a class="n" href="#sequences"><i>5</i>Sequences</a><a class="n" href="#continuity"><i>6</i>Continuous functions</a><a class="n" href="#integration"><i>7</i>Integration</a><a class="n" href="#series"><i>8</i>Series</a><a class="n" href="#differentiation"><i>9</i>Differentiation</a><a class="n" href="#power-series"><i>10</i>Power series</a><a class="n" href="#multivariate"><i>11</i>Multivariate calculus</a><a class="n" href="#numerical"><i>12</i>Numerical methods</a><a class="n" href="#metric"><i>13</i>Metric spaces</a><a class="n" href="#vectors"><i>14</i>Vector derivatives</a><a class="n" href="#epilogue"><i>15</i>Epilogue</a></nav>
+<div class="shell"><nav class="rail" aria-label="Chapters"><p class="sub">Interactive lecture notes</p><a class="n" href="#home"><i></i>Start here</a><a class="n" href="#toolkit"><i>★</i>Problem-solving toolkit</a><h6>Before the course</h6><a class="n" href="#why"><i>2</i>Why calculus?</a><h6>Part I · Preliminaries</h6><a class="n" href="#sets"><i>3</i>Sets</a><a class="n" href="#proofs"><i>4</i>Proofs</a><h6>Part II · Foundations of analysis</h6><a class="n" href="#sequences"><i>5</i>Sequences</a><a class="n" href="#continuity"><i>6</i>Continuous functions</a><a class="n" href="#integration"><i>7</i>Integration</a><a class="n" href="#series"><i>8</i>Series</a><a class="n" href="#differentiation"><i>9</i>Differentiation</a><a class="n" href="#power-series"><i>10</i>Power series</a><a class="n" href="#multivariate"><i>11</i>Multivariate calculus</a><a class="n" href="#numerical"><i>12</i>Numerical methods</a><a class="n" href="#metric"><i>13</i>Metric spaces</a><a class="n" href="#vectors"><i>14</i>Vector derivatives</a><a class="n" href="#epilogue"><i>15</i>Epilogue</a></nav>
 <main><section class="ch" id="ch-home" data-t="Start">
 <header>
 <p class="eyebrow">Imperial College London · Department of Computing · first-year Calculus</p>
@@ -40,12 +40,14 @@
 <li><b>Read, then move something.</b> Panels marked <b>Lab</b> are interactive. Change a slider, drag a point, pick another example. Each lab ends with a line on what to notice.</li>
 <li><b>Coloured boxes</b> carry the formal content, numbered as in the notes: <span class="ad c1">Definition</span> blue, <span class="ad c2">Theorem / Lemma</span> orange, <span class="ad c4">Example</span> green.</li>
 <li><b>Proofs</b> sit in fold-away panels, open by default. <b>Exercises</b> are folded shut; open one to see a hint or solution sketch.</li>
+<li><b>Learning to solve.</b> Every chapter ends with <span class="ad c4">Solve</span> method boxes (purple), <span class="ad c4">Practice</span> worked problems that reveal one step at a time, and <span class="ad c2">Watch out</span> common questions and mistakes. The <a href="#toolkit">Problem-solving toolkit</a> collects the "what do I do?" tables, formula sheets and a practice drill.</li>
 <li>Sections tagged <span class="ad">Additional material</span> are in the notes but are not examinable.</li>
 <li>Chapters 2 to 4 are preliminary reading (they overlap with Discrete Mathematics). The calculus course proper starts at Chapter 5, Sequences.</li>
 </ul>
 
 <h3>The chapters</h3>
 <div class="cards">
+<a class="card" href="#toolkit"><i>★</i><b>Problem-solving toolkit</b><span>What to do when a question is in front of you: method lookup tables, checklists for limits, series and integrals, formula sheets, proof templates and a practice drill.</span></a>
 <a class="card" href="#why"><i>2</i><b>Why calculus?</b><span>Pebbles, Newton's apple, the Industrial Revolution and AlphaGo. Why a computer scientist still needs rates of change.</span></a>
 <a class="card" href="#sets"><i>3</i><b>Sets</b><span>Membership, union, intersection, De Morgan, images and preimages, and counting infinite sets.</span></a>
 <a class="card" href="#proofs"><i>4</i><b>Proofs</b><span>Implication, contradiction, counterexamples, quantifiers $\forall,\exists$ and induction.</span></a>
@@ -74,6 +76,148 @@
 <li><a href="#metric">Metric spaces</a> strip the idea of closeness down to three axioms, and <a href="#vectors">vector derivatives</a> apply everything to train a model.</li>
 </ol>
 <p style="color:var(--mute);font-size:14px">Source: <i>Calculus</i> lecture notes, Abbas Edalat, Department of Computing, Imperial College London, version of 6 November 2026 (originally based on Jeremy Bradley's 2014/15 material). The explanations between the numbered results and the short solution sketches for exercises are written for this page.</p>
+</section>
+<section class="ch" id="ch-toolkit" data-t="Problem-solving toolkit">
+<header>
+<p class="eyebrow">Start here · How to actually solve things</p>
+<h2>Problem-solving toolkit</h2>
+<p class="lede">The theory chapters tell you <i>what is true</i>. This page tells you <i>what to do</i> when a question is in front of you: how to recognise what kind of problem it is, which method to reach for, and how to check the answer. Every chapter also ends with its own methods, worked problems and common questions.</p>
+</header>
+
+<h3 id="tk-routine">A routine for any problem</h3>
+<ol class="flow">
+<li><b>Name the task.</b>Is it asking you to <i>compute</i> a value, <i>decide</i> something (converges? continuous? injective?), or <i>prove</i> a statement? Each has a different shape of answer.</li>
+<li><b>Write down the definition.</b>Most stuck moments come from not writing out what the words mean. "$f$ is continuous at $a$" means $\lim_{x\to a}f(x)=f(a)$. "$(a_n)\to l$" means $\forall\epsilon\gt0\ \exists N\ \forall n\gt N:\ |a_n-l|\lt\epsilon$. Put it on the page.</li>
+<li><b>Match the pattern.</b>Use the tables below. A factorial or $c^n$ suggests the ratio test; $\sqrt{\ }-\sqrt{\ }$ suggests the conjugate; "show there is a solution" suggests the intermediate value theorem; "for all $n\in\mathbb N$" suggests induction.</li>
+<li><b>Do rough work separately.</b>For $\epsilon$–$N$ and $\epsilon$–$\delta$ proofs, you work backwards from the inequality you want in rough, then write the proof forwards.</li>
+<li><b>Write the clean answer.</b>State the method, show each step, and say which theorem justifies each step ("by the sandwich theorem", "since $|r|\lt1$").</li>
+<li><b>Check.</b>Plug in a large $n$ or a nearby $x$ numerically. Check signs, units and special cases ($n=1$, $x=0$). Differentiate your antiderivative. Does a probability exceed 1? Does an area come out negative?</li>
+</ol>
+
+<h3 id="tk-find">I need to find…</h3>
+<p>Look up what the question asks for, use the method, and follow the link to the chapter with worked examples.</p>
+<div class="tw"><table>
+<tr><th>You need to…</th><th>Go-to method</th><th>Where</th></tr>
+<tr><td>the limit of a sequence $a_n$</td><td>Divide by the dominant term; conjugate for $\sqrt{\ }$ differences; sandwich for $\sin$, $\cos$, $(-1)^n$; ratio $a_{n+1}/a_n$ for powers and factorials</td><td><a href="#sequences/seq-methods">Sequences</a></td></tr>
+<tr><td>to prove $a_n\to l$ from the definition</td><td>Simplify $|a_n-l|$, bound it by something like $C/n$, solve $C/n\lt\epsilon$ for $n$, set $N=\lceil C/\epsilon\rceil$</td><td><a href="#sequences/seq-methods">Sequences</a></td></tr>
+<tr><td>the limit of a recursive sequence</td><td>Show bounded and monotone (by induction), so it converges; then solve $l=g(l)$</td><td><a href="#sequences/seq-problems">Sequences</a></td></tr>
+<tr><td>$\sup$ or $\inf$ of a set</td><td>Guess $s$, show it is an upper bound, then show nothing smaller is: for each $\epsilon$ find an element $\gt s-\epsilon$</td><td><a href="#sequences/seq-problems">Sequences</a></td></tr>
+<tr><td>$\lim_{x\to a}f(x)$</td><td>Substitute. If $\frac00$: factor and cancel, rationalise, use standard limits, Taylor or L'Hôpital. If piecewise or $|\cdot|$: compare one-sided limits</td><td><a href="#continuity/cont-methods">Continuity</a></td></tr>
+<tr><td>whether $f$ is continuous at $a$</td><td>Check: $f(a)$ defined, left limit $=$ right limit $=f(a)$</td><td><a href="#continuity/cont-methods">Continuity</a></td></tr>
+<tr><td>that an equation has a solution</td><td>Put everything on one side as $g(x)=0$, find a sign change, use the intermediate value theorem; use $g'\gt0$ for uniqueness</td><td><a href="#continuity/cont-problems">Continuity</a></td></tr>
+<tr><td>a derivative</td><td>Power, product, quotient and chain rules; logarithmic differentiation for $x^x$ or messy products</td><td><a href="#differentiation/diff-methods">Differentiation</a></td></tr>
+<tr><td>a tangent line or a linear approximation</td><td>$y=f(a)+f'(a)(x-a)$</td><td><a href="#differentiation/diff-problems">Differentiation</a></td></tr>
+<tr><td>the max or min of $f$ on $[a,b]$</td><td>Solve $f'(x)=0$; evaluate $f$ there and at the endpoints $a$, $b$; compare</td><td><a href="#differentiation/diff-problems">Differentiation</a></td></tr>
+<tr><td>a limit of the form $\frac00$, $\frac\infty\infty$, $0\cdot\infty$</td><td>L'Hôpital (after rewriting as a quotient) or Taylor expansion</td><td><a href="#differentiation/diff-problems">Differentiation</a></td></tr>
+<tr><td>an approximation with an error bound</td><td>Taylor polynomial $P_n$, Lagrange remainder $\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$, bound $f^{(n+1)}$ on the interval</td><td><a href="#differentiation/diff-problems">Differentiation</a></td></tr>
+<tr><td>a definite integral</td><td>Antiderivative and $F(b)-F(a)$; substitution; by parts; partial fractions</td><td><a href="#integration/int-methods">Integration</a></td></tr>
+<tr><td>an integral from the definition</td><td>Uniform partition, upper and lower sums with $\sum i$, $\sum i^2$ formulas, let $n\to\infty$</td><td><a href="#integration/int-problems">Integration</a></td></tr>
+<tr><td>an improper integral</td><td>Replace the bad endpoint by $t$, integrate, take $\lim_{t}$; compare with $\int 1/x^p$</td><td><a href="#integration/int-problems">Integration</a></td></tr>
+<tr><td>whether a series converges</td><td>The checklist below</td><td><a href="#toolkit/tk-series">Below</a></td></tr>
+<tr><td>the sum of a series</td><td>Geometric $\frac{\text{first}}{1-r}$; telescoping partial sums; recognise a known power series at a point</td><td><a href="#series/ser-problems">Series</a></td></tr>
+<tr><td>a radius of convergence</td><td>$R=1/\lim|a_{n+1}/a_n|$ or $1/\lim|a_n|^{1/n}$; test the two endpoints separately</td><td><a href="#power-series/ps-methods">Power series</a></td></tr>
+<tr><td>a Maclaurin or Taylor series</td><td>Build from known series by substituting, multiplying, differentiating or integrating; only use $f^{(n)}(0)/n!$ as a last resort</td><td><a href="#power-series/ps-problems">Power series</a></td></tr>
+<tr><td>partial derivatives or the gradient</td><td>Differentiate in one variable, holding the others constant; $\nabla f=(f_x,f_y)$</td><td><a href="#multivariate/mv-methods">Multivariate</a></td></tr>
+<tr><td>a rate of change in a direction</td><td>$D_{\mathbf u}f=\nabla f\cdot\mathbf u$ with $\mathbf u$ a unit vector</td><td><a href="#multivariate/mv-problems">Multivariate</a></td></tr>
+<tr><td>to classify critical points of $f(x,y)$</td><td>Solve $f_x=f_y=0$; $D=f_{xx}f_{yy}-f_{xy}^2$; $D\gt0$ min/max by sign of $f_{xx}$, $D\lt0$ saddle</td><td><a href="#multivariate/mv-methods">Multivariate</a></td></tr>
+<tr><td>a root numerically</td><td>Newton $x_{n+1}=x_n-f(x_n)/f'(x_n)$; bisection when you need a guarantee</td><td><a href="#numerical/num-methods">Numerical</a></td></tr>
+<tr><td>a minimum numerically</td><td>Gradient descent $\mathbf x\leftarrow\mathbf x-\eta\nabla f$; Newton on $f'$</td><td><a href="#numerical/num-problems">Numerical</a></td></tr>
+<tr><td>whether $d$ is a metric</td><td>Check the three axioms; the triangle inequality is usually the one that fails</td><td><a href="#metric/met-methods">Metric spaces</a></td></tr>
+<tr><td>a line of best fit</td><td>Slope $S_{xy}/S_{xx}$, intercept $\bar y-\text{slope}\cdot\bar x$; in matrix form $X^TX\mathbf w=X^T\mathbf y$</td><td><a href="#vectors/vec-problems">Vector derivatives</a></td></tr>
+<tr><td>to prove "for all $n$"</td><td>Induction: base case, assume $P(n)$, prove $P(n+1)$</td><td><a href="#proofs/pr-methods">Proofs</a></td></tr>
+<tr><td>to show two sets are equal</td><td>Double inclusion: $x\in A\Rightarrow x\in B$ and back</td><td><a href="#sets/set-methods">Sets</a></td></tr>
+<tr><td>to show a set is countable</td><td>List it, or give an injection into $\mathbb N$</td><td><a href="#sets/set-problems">Sets</a></td></tr>
+</table></div>
+
+<h3 id="tk-limits">How to evaluate a limit</h3>
+<ol class="flow">
+<li><b>Substitute.</b>If $f$ is continuous at $a$ and you get a number, that is the answer. Polynomials, $\sin$, $\cos$, $e^x$, and quotients with non-zero denominators are all continuous.</li>
+<li><b>Identify the indeterminate form.</b>$\frac00,\ \frac\infty\infty,\ \infty-\infty,\ 0\cdot\infty,\ 1^\infty,\ 0^0,\ \infty^0$. Only these need work. Forms like $\frac10$ (blows up) or $\frac0\infty$ ($=0$) are not indeterminate.</li>
+<li><b>Algebra first.</b>Factor and cancel ($\frac{x^2-4}{x-2}=x+2$). Multiply by the conjugate for roots. Divide by the dominant term at $\infty$. Combine fractions for $\infty-\infty$.</li>
+<li><b>Standard limits.</b>$\frac{\sin x}x\to1$, $\frac{1-\cos x}{x^2}\to\frac12$, $\frac{e^x-1}x\to1$, $\frac{\ln(1+x)}x\to1$ as $x\to0$; $(1+\frac an)^n\to e^a$; $n^{1/n}\to1$.</li>
+<li><b>Sandwich.</b>For bounded oscillation times something going to 0: $|x\sin\frac1x|\le|x|\to0$.</li>
+<li><b>L'Hôpital or Taylor.</b>For $\frac00$ or $\frac\infty\infty$, differentiate top and bottom separately. For $1^\infty$, $0^0$, $\infty^0$: take logs first, $f^g=e^{g\ln f}$. Taylor series often give the answer faster and show <i>why</i>.</li>
+<li><b>One-sided limits.</b>With $|x|$, piecewise definitions, $\sqrt{\ }$ near 0 or $\frac1x$: compute left and right separately. The limit exists only if they agree.</li>
+</ol>
+<div class="b rem"><b class="t">Growth hierarchy (as $n\to\infty$)</b>$\ln n\ \ll\ n^p\ (p\gt0)\ \ll\ c^n\ (c\gt1)\ \ll\ n!\ \ll\ n^n$. Each is eventually negligible compared with the next, so the ratio of any one to a later one tends to $0$. Example: $\frac{n^{100}}{1.01^n}\to0$.</div>
+
+<h3 id="tk-series">Which convergence test? (series)</h3>
+<ol class="flow">
+<li><b>Divergence test.</b>Does $a_n\to0$? If not, $\sum a_n$ <b>diverges</b>, done. If yes, you know nothing yet (the harmonic series has $a_n\to0$ and diverges).</li>
+<li><b>Recognise a standard series.</b>Geometric $\sum r^n$ converges iff $|r|\lt1$. $p$-series $\sum\frac1{n^p}$ converges iff $p\gt1$. Telescoping: write out the partial sum.</li>
+<li><b>Factorials or $c^n$?</b>Ratio test: $L=\lim\bigl|\frac{a_{n+1}}{a_n}\bigr|$. $L\lt1$ converges, $L\gt1$ diverges, $L=1$ tells you nothing.</li>
+<li><b>Whole term to the power $n$?</b>Root test: $L=\lim|a_n|^{1/n}$, with the same conclusions.</li>
+<li><b>Rational function or roots of $n$?</b>Keep the dominant terms to get a $p$-series to compare with, e.g. $\frac{2n+1}{n^3+5}\approx\frac2{n^2}$. Use the limit comparison test: if $a_n/b_n\to c\in(0,\infty)$, both converge or both diverge.</li>
+<li><b>Mixed signs?</b>Try $\sum|a_n|$ first: absolute convergence implies convergence. If that fails and the signs alternate with $|a_n|$ decreasing to $0$, the alternating series test gives (conditional) convergence.</li>
+</ol>
+<div class="b warn"><b class="t">The comparison direction trap</b>Smaller than a convergent series means convergent. Bigger than a divergent series means divergent. But "bigger than a convergent one" or "smaller than a divergent one" tells you <b>nothing</b>. If your comparison goes the wrong way, switch to the limit comparison test.</div>
+
+<h3 id="tk-integrals">Which integration technique?</h3>
+<ol class="flow">
+<li><b>Is it in the table?</b>Check the standard integrals below, after simplifying (expand brackets, split fractions, use $\sin^2x=\frac{1-\cos2x}2$).</li>
+<li><b>Is a function multiplied by (a multiple of) its inner derivative?</b>Substitute $u=$ inner function: $\int2xe^{x^2}dx$, $\int\frac{\cos x}{\sin x}dx$, $\int\frac{f'(x)}{f(x)}dx=\ln|f(x)|$. Change the limits too.</li>
+<li><b>A product of two different kinds of function?</b>By parts, $\int u\,dv=uv-\int v\,du$. Pick $u$ in the order <b>L</b>og, <b>I</b>nverse trig, <b>A</b>lgebraic, <b>T</b>rig, <b>E</b>xponential (LIATE): $u$ is the one that gets simpler when differentiated.</li>
+<li><b>A rational function?</b>If the degree on top is at least the degree on the bottom, divide first. Then factor the denominator and split into partial fractions.</li>
+<li><b>An infinite limit or a blow-up inside $[a,b]$?</b>It is improper: split at the bad point, replace it by $t$, and take a limit. Check for a hidden blow-up, such as $\frac1{x^2}$ on $[-1,1]$.</li>
+<li><b>Check by differentiating.</b>$\frac{d}{dx}$ of your answer should give back the integrand.</li>
+</ol>
+
+<h3 id="tk-formulas">Formula sheet</h3>
+<div class="tw"><table>
+<tr><th>$f(x)$</th><th>$f'(x)$</th><th>$\int f(x)\,dx$</th></tr>
+<tr><td>$x^n$</td><td>$nx^{n-1}$</td><td>$\frac{x^{n+1}}{n+1}+C\ (n\ne-1)$</td></tr>
+<tr><td>$\frac1x$</td><td>$-\frac1{x^2}$</td><td>$\ln|x|+C$</td></tr>
+<tr><td>$e^{ax}$</td><td>$ae^{ax}$</td><td>$\frac1ae^{ax}+C$</td></tr>
+<tr><td>$a^x$</td><td>$a^x\ln a$</td><td>$\frac{a^x}{\ln a}+C$</td></tr>
+<tr><td>$\ln x$</td><td>$\frac1x$</td><td>$x\ln x-x+C$</td></tr>
+<tr><td>$\sin x$</td><td>$\cos x$</td><td>$-\cos x+C$</td></tr>
+<tr><td>$\cos x$</td><td>$-\sin x$</td><td>$\sin x+C$</td></tr>
+<tr><td>$\tan x$</td><td>$\sec^2x$</td><td>$-\ln|\cos x|+C$</td></tr>
+<tr><td>$\arctan x$</td><td>$\frac1{1+x^2}$</td><td>(so $\int\frac{dx}{1+x^2}=\arctan x+C$)</td></tr>
+<tr><td>$\arcsin x$</td><td>$\frac1{\sqrt{1-x^2}}$</td><td>(so $\int\frac{dx}{\sqrt{1-x^2}}=\arcsin x+C$)</td></tr>
+</table></div>
+<div class="tw"><table>
+<tr><th>Maclaurin series</th><th>valid for</th></tr>
+<tr><td>$\frac1{1-x}=1+x+x^2+x^3+\cdots=\sum x^n$</td><td>$|x|\lt1$</td></tr>
+<tr><td>$e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots=\sum\frac{x^n}{n!}$</td><td>all $x$</td></tr>
+<tr><td>$\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots$</td><td>all $x$</td></tr>
+<tr><td>$\cos x=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\cdots$</td><td>all $x$</td></tr>
+<tr><td>$\ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\cdots$</td><td>$-1\lt x\le1$</td></tr>
+<tr><td>$\arctan x=x-\frac{x^3}3+\frac{x^5}5-\cdots$</td><td>$|x|\le1$</td></tr>
+<tr><td>$(1+x)^\alpha=1+\alpha x+\frac{\alpha(\alpha-1)}{2!}x^2+\cdots$</td><td>$|x|\lt1$</td></tr>
+</table></div>
+<div class="tw"><table>
+<tr><th>Sums to remember</th><th></th></tr>
+<tr><td>$\sum_{i=1}^n i=\frac{n(n+1)}2$</td><td>$\sum_{i=1}^n i^2=\frac{n(n+1)(2n+1)}6$</td></tr>
+<tr><td>$\sum_{i=0}^{n-1}r^i=\frac{1-r^n}{1-r}$</td><td>$\sum_{i=0}^\infty r^i=\frac1{1-r}$ for $|r|\lt1$</td></tr>
+<tr><td>$\sum\frac1{n^p}$ converges iff $p\gt1$</td><td>$\int_1^\infty\frac{dx}{x^p}$ converges iff $p\gt1$; $\int_0^1\frac{dx}{x^p}$ iff $p\lt1$</td></tr>
+</table></div>
+
+<h3 id="tk-proofs">Proof templates</h3>
+<div class="b how"><b class="t">Template · $a_n\to l$ ($\epsilon$–$N$)</b><ol>
+<li><i>Rough work:</i> simplify $|a_n-l|$ and bound it above by something simple, e.g. $\frac{C}{n}$. Solve $\frac Cn\lt\epsilon$: $n\gt\frac C\epsilon$.</li>
+<li><i>Write:</i> "Let $\epsilon\gt0$. Choose $N=\lceil C/\epsilon\rceil$. For $n\gt N$, $|a_n-l|\le\frac Cn\lt\frac CN\le\epsilon$. Hence $a_n\to l$."</li></ol></div>
+<div class="b how"><b class="t">Template · $\lim_{x\to a}f(x)=l$ ($\epsilon$–$\delta$)</b><ol>
+<li><i>Rough work:</i> write $|f(x)-l|$ as $|x-a|\cdot(\text{something})$. Restrict $\delta\le1$ to bound the "something" by a constant $K$.</li>
+<li><i>Write:</i> "Let $\epsilon\gt0$ and $\delta=\min(1,\epsilon/K)$. If $0\lt|x-a|\lt\delta$ then $|f(x)-l|\le K|x-a|\lt K\delta\le\epsilon$."</li></ol></div>
+<div class="b how"><b class="t">Template · induction</b><ol>
+<li><b>Base:</b> check $P(n_0)$ directly.</li>
+<li><b>Step:</b> "Assume $P(n)$ for some $n\ge n_0$." Write the $P(n+1)$ statement, find the $P(n)$ part inside it, and use the assumption.</li>
+<li><b>Conclude:</b> "By induction $P(n)$ holds for all $n\ge n_0$."</li></ol></div>
+<div class="b how"><b class="t">Template · contradiction</b><ol>
+<li>"Suppose, for a contradiction, that [the negation]."</li>
+<li>Derive consequences until two of them clash, or one contradicts a known fact.</li>
+<li>"This is a contradiction, so [the statement] holds."</li></ol></div>
+<div class="b how"><b class="t">Template · disproving "for all"</b>One explicit counterexample is enough, and it is a complete proof. Give the specific values and compute both sides.</div>
+
+<h3 id="tk-drill">Practice</h3>
+<div class="drill" id="drill"></div>
+
+<h3 id="tk-faq">Common questions</h3>
+<details class="faq"><summary>I don't know where to start. What do I do?</summary><div><p>Write down every definition in the question in symbols. Then write what you want to show in symbols. The gap between them is the problem. Try a concrete example ($n=1,2,3$, or $x=0.1,0.01$) to see what is going on. Look for the matching row in the "I need to find…" table above.</p></div></details>
+<details class="faq"><summary>How much detail do I need in a proof?</summary><div><p>Every step should follow from the previous one by a rule you could name: an axiom, a definition, a theorem from the course, or algebra. If a step needs a sentence of explanation, write the sentence. Name the theorems you use ("by the ratio test", "by the intermediate value theorem") and check that their conditions hold: "$f$ is continuous on $[0,1]$" before using the IVT.</p></div></details>
+<details class="faq"><summary>How do I check my answer when there is no answer key?</summary><div><p>Numerically: compute $a_{1000}$, $f(1.001)$, or the first 20 partial sums of the series. Differentiate an antiderivative. Check special cases ($n=1$ in a sum formula). Check dimensions and signs: an area under a positive function is positive, and a probability is between 0 and 1. The labs on each page are also a check.</p></div></details>
+<details class="faq"><summary>When is a limit "not existing" a valid answer?</summary><div><p>When the left and right limits differ ($\lim_{x\to0}\frac{|x|}x$), when a sequence has two subsequences with different limits ($(-1)^n$), or when it oscillates without settling ($\sin\frac1x$ at 0). Say <i>why</i> it fails. "Tends to $\infty$" is a more precise answer than "does not exist" when that is what happens.</p></div></details>
 </section>
 <section class="ch" id="ch-why" data-t="Why calculus?">
 <header>
@@ -216,6 +360,78 @@ These also hold for unions and intersections of arbitrarily many sets (Remark 2)
 <p class="note">In each case nothing is skipped and nothing is counted twice, so the set is in one-to-one correspondence with $\mathbb N$. The diagonal walk is the reason a countable union of countable sets is countable.</p>
 </figure>
 
+<h3 id="set-methods">Methods: how to solve set problems <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · prove $A=B$ (double inclusion)</b><ol>
+<li>Take an arbitrary $x\in A$. Unpack what membership means using the definitions of $\cup,\cap,\setminus,{}^c$.</li>
+<li>Rewrite the logic until it says $x\in B$. That proves $A\subseteq B$.</li>
+<li>Do the same from $B$ to $A$. Often the same chain of "iff"s works both ways, and you can write it once with $\iff$.</li></ol></div>
+<div class="b how"><b class="t">Method · disprove a set identity</b>Draw a Venn diagram to see which region differs, then pick the smallest sets that put one element in that region, e.g. $A=B=C=\{1\}$. Compute both sides explicitly.</div>
+<div class="b how"><b class="t">Method · image $f(A)$ and preimage $f^{-1}(B)$</b><ul>
+<li><b>Image:</b> where does $f$ send the points of $A$? Find where $f$ is increasing or decreasing on $A$, and evaluate at the endpoints and turning points. The image is the range of values you hit.</li>
+<li><b>Preimage:</b> solve the condition $f(x)\in B$ for $x$. This is an inequality problem. $f^{-1}$ here does <i>not</i> need $f$ to have an inverse function.</li></ul></div>
+<div class="b how"><b class="t">Method · injective, surjective, bijective</b><ul>
+<li><b>Injective:</b> assume $f(x)=f(y)$ and deduce $x=y$. To disprove it, find $x\ne y$ with $f(x)=f(y)$.</li>
+<li><b>Surjective:</b> take an arbitrary $y$ in the codomain and solve $f(x)=y$ for an $x$ <i>in the domain</i>. To disprove it, find a $y$ that is never hit.</li>
+<li><b>Bijective:</b> both. The formula for $x$ that you found in the surjectivity step is the inverse $f^{-1}(y)$.</li></ul></div>
+<div class="b how"><b class="t">Method · countable or not</b>Countable: list the elements as a sequence $s_0,s_1,s_2,\dots$ in which every element appears, or give an injection into $\mathbb N$. Unions and products of countably many countable sets are countable. Uncountable: diagonal argument, or a surjection from the set onto a known uncountable set such as $\mathbb R$ or $[0,1]$.</div>
+
+<h3 id="set-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.1</span>Let $A=\{1,2,3\}$, $B=\{2,3,4\}$, $C=\{3,4,5\}$. Find $A\cup B$, $A\cap C$, $A\setminus(B\cap C)$, $A\times\{0,1\}$ and $|\mathcal P(A)|$.</p>
+<ol class="wp-steps">
+<li>$A\cup B$ contains everything in either set: $\{1,2,3,4\}$.</li>
+<li>$A\cap C$ contains what is in both: $\{3\}$.</li>
+<li>Inner brackets first: $B\cap C=\{3,4\}$, so $A\setminus\{3,4\}=\{1,2\}$.</li>
+<li>$A\times\{0,1\}$ is all ordered pairs: $\{(1,0),(1,1),(2,0),(2,1),(3,0),(3,1)\}$, which has $3\cdot2=6$ elements.</li>
+<li>A set with $n$ elements has $2^n$ subsets (each element is in or out), so $|\mathcal P(A)|=2^3=8$.</li></ol>
+<p class="wp-ans">$\{1,2,3,4\}$, $\{3\}$, $\{1,2\}$, 6 pairs, $8$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.2</span>Prove that $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$.</p>
+<ol class="wp-steps">
+<li><b>Set up.</b> Use double inclusion via a chain of equivalences for an arbitrary $x$.</li>
+<li>$x\in A\cap(B\cup C)\iff x\in A\ \wedge\ (x\in B\vee x\in C)$, by the definitions of $\cap$ and $\cup$.</li>
+<li>Logic distributes $\wedge$ over $\vee$: $\iff (x\in A\wedge x\in B)\vee(x\in A\wedge x\in C)$.</li>
+<li>$\iff x\in A\cap B\ \vee\ x\in A\cap C\iff x\in(A\cap B)\cup(A\cap C)$.</li>
+<li>Every step is an "iff", so both inclusions hold at once and the sets are equal.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.3</span>Is $A\setminus(B\setminus C)=(A\setminus B)\setminus C$ true for all sets?</p>
+<ol class="wp-steps">
+<li><b>Guess using a Venn diagram.</b> The left side keeps the elements of $A\cap B\cap C$, because they are not in $B\setminus C$. The right side removes them. So try an element in all three sets.</li>
+<li>Take $A=B=C=\{1\}$. Then $B\setminus C=\varnothing$, so the left side is $A\setminus\varnothing=\{1\}$.</li>
+<li>Right side: $A\setminus B=\varnothing$, so $\varnothing\setminus C=\varnothing$.</li></ol>
+<p class="wp-ans">False: $\{1\}\ne\varnothing$ is a counterexample.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.4</span>Let $f:\mathbb R\to\mathbb R$, $f(x)=x^2$. Find $f([-1,2])$ and $f^{-1}([1,4])$.</p>
+<ol class="wp-steps">
+<li><b>Image.</b> On $[-1,2]$, $x^2$ decreases from $1$ to $0$ (at $x=0$), then increases to $4$. The smallest value is $0$ and the largest is $4$, and every value in between is hit by continuity.</li>
+<li>So $f([-1,2])=[0,4]$. Note it is <i>not</i> $[f(-1),f(2)]=[1,4]$, because the minimum is inside the interval.</li>
+<li><b>Preimage.</b> Solve $1\le x^2\le4$: that is $1\le|x|\le2$.</li>
+<li>So $x\in[-2,-1]\cup[1,2]$.</li></ol>
+<p class="wp-ans">$f([-1,2])=[0,4]$; $f^{-1}([1,4])=[-2,-1]\cup[1,2]$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.5</span>Is $f:\mathbb R\to\mathbb R$, $f(x)=3x-5$ a bijection? If so, find its inverse. Is $g:\mathbb R\to\mathbb R$, $g(x)=x^2$?</p>
+<ol class="wp-steps">
+<li><b>$f$ injective:</b> $3x-5=3y-5\Rightarrow3x=3y\Rightarrow x=y$.</li>
+<li><b>$f$ surjective:</b> given $y\in\mathbb R$, solve $3x-5=y$: $x=\frac{y+5}3\in\mathbb R$. So every $y$ is hit.</li>
+<li>So $f$ is a bijection, and the formula from step 2 is the inverse: $f^{-1}(y)=\frac{y+5}3$.</li>
+<li><b>$g$:</b> $g(-1)=g(1)$ with $-1\ne1$, so it is not injective. $g(x)=-1$ has no solution, so it is not surjective.</li>
+<li>Restricting fixes both: $g:[0,\infty)\to[0,\infty)$ is a bijection with inverse $\sqrt y$. Domain and codomain are part of the function.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 3.6</span>Show that $\mathbb Z$ is countable.</p>
+<ol class="wp-steps">
+<li><b>Idea:</b> list the integers alternating signs: $0,-1,1,-2,2,-3,3,\dots$. Every integer appears exactly once.</li>
+<li><b>Formula:</b> $f:\mathbb N\to\mathbb Z$ with $f(n)=\frac n2$ for even $n$ and $f(n)=-\frac{n+1}2$ for odd $n$. Check: $f(0)=0$, $f(1)=-1$, $f(2)=1$, $f(3)=-2$.</li>
+<li>Even $n$ give exactly the non-negative integers, and odd $n$ give exactly the negative integers, each once. So $f$ is a bijection.</li></ol>
+<p class="wp-ans">$\mathbb Z$ is countable.</p></div>
+
+<h3 id="set-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>What is the difference between $\in$ and $\subseteq$?</summary><div><p>$x\in A$: $x$ is an element of $A$. $B\subseteq A$: every element of $B$ is in $A$. For $A=\{1,\{2\}\}$: $1\in A$, $\{1\}\subseteq A$, $\{2\}\in A$, but $2\notin A$ and $\{2\}\not\subseteq A$.</p></div></details>
+<details class="faq"><summary>Is $\varnothing$ a subset of every set?</summary><div><p>Yes. "Every element of $\varnothing$ is in $A$" is vacuously true, because there are no elements to check. But $\varnothing\in A$ only if $A$ actually contains the empty set as an element.</p></div></details>
+<details class="faq"><summary>Is $f(A\cap B)=f(A)\cap f(B)$?</summary><div><p>Only $\subseteq$ holds in general. Counterexample: $f(x)=x^2$, $A=\{-1\}$, $B=\{1\}$. Then $f(A\cap B)=f(\varnothing)=\varnothing$, but $f(A)\cap f(B)=\{1\}$. Equality holds when $f$ is injective. Preimages behave perfectly: $f^{-1}(C\cap D)=f^{-1}(C)\cap f^{-1}(D)$, and the same for $\cup$ and complements.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Proving only one inclusion when asked for equality.</li>
+<li>Checking a set identity on one example and calling it a proof. Examples can only <i>disprove</i>.</li>
+<li>Assuming $f^{-1}(B)$ needs $f$ to be invertible. Preimages always exist.</li>
+<li>Computing the image of an interval from its endpoints when $f$ turns around inside it.</li></ul></div>
 <h3>Historical remarks</h3>
 <p><b>Georg Cantor</b> (1845–1918) founded modern set theory. Kronecker saw "no mathematics there"; Wittgenstein later called it "utter nonsense". Hilbert answered: "No one shall expel us from the paradise that Cantor has created." The Royal Society gave Cantor its Sylvester Medal in 1904.</p>
 <p>Set theory's success fed <b>logicism</b>, the belief that mathematics reduces to logic (Frege, Dedekind, Peano, Russell and Whitehead), and <b>Hilbert's programme</b>: find a finite, complete set of axioms for all mathematics and prove them consistent. Russell found his paradox in 1901. Zermelo's 1908 axioms, refined by Fraenkel and Skolem, became <b>Zermelo–Fraenkel set theory</b>; with the axiom of choice it is <b>ZFC</b>, the standard foundation today. In 1931 <b>Gödel's incompleteness theorems</b> showed that any consistent system with computable axioms that can express arithmetic contains true statements it cannot prove, and cannot prove its own consistency.</p>
@@ -301,6 +517,80 @@ These also hold for unions and intersections of arbitrarily many sets (Remark 2)
 <p class="note">Repeating the cut leaves $n-2$ triangles, each contributing $\pi$. The induction is this picture read from the smallest polygon upwards.</p>
 </figure>
 
+<h3 id="pr-methods">Methods: choosing a proof technique <span class="ad c4">Solve</span></h3>
+<div class="tw"><table>
+<tr><th>If the statement looks like…</th><th>try…</th></tr>
+<tr><td>"if $P$ then $Q$", with $P$ giving you something concrete</td><td><b>Direct proof:</b> assume $P$, push forward to $Q$.</td></tr>
+<tr><td>"if $P$ then $Q$", but $\neg Q$ is easier to use than $P$</td><td><b>Contrapositive:</b> prove $\neg Q\Rightarrow\neg P$ (same truth value).</td></tr>
+<tr><td>"there is no…", "is irrational", "infinitely many"</td><td><b>Contradiction:</b> assume the opposite and derive something impossible.</td></tr>
+<tr><td>"for all $n\ge n_0$"</td><td><b>Induction.</b></td></tr>
+<tr><td>"for all …" and you suspect it is false</td><td><b>Counterexample.</b></td></tr>
+<tr><td>"there exists …"</td><td><b>Construct it</b> explicitly, or use a theorem (IVT, completeness) that guarantees it.</td></tr>
+<tr><td>"$P$ if and only if $Q$"</td><td>Prove both directions $P\Rightarrow Q$ and $Q\Rightarrow P$ separately.</td></tr>
+</table></div>
+<div class="b how"><b class="t">Method · negating quantified statements</b>Swap $\forall\leftrightarrow\exists$, keep the order, and negate the final condition. $\neg(\forall x\,\exists y\ P(x,y))\equiv\exists x\,\forall y\ \neg P(x,y)$. Negations of inequalities: $\neg(a\lt b)$ is $a\ge b$. Negation of an implication: $\neg(P\Rightarrow Q)\equiv P\wedge\neg Q$.</div>
+<div class="b how"><b class="t">Method · induction step that works</b><ol>
+<li>Write out $P(n+1)$ explicitly as the target.</li>
+<li>Find the piece of it that is $P(n)$. For sums, split off the last term: $\sum_{i=1}^{n+1}=\sum_{i=1}^{n}+(n+1)\text{th term}$. For products or powers, factor out one copy: $2^{n+1}=2\cdot2^n$.</li>
+<li>Replace that piece using the hypothesis, then do algebra until you reach the target.</li></ol></div>
+
+<h3 id="pr-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.1</span>Prove: if $n$ is odd, then $n^2$ is odd.</p>
+<ol class="wp-steps">
+<li><b>Direct proof.</b> Use the definition: $n$ odd means $n=2k+1$ for some integer $k$.</li>
+<li>$n^2=4k^2+4k+1=2(2k^2+2k)+1$.</li>
+<li>$2k^2+2k$ is an integer, so $n^2$ has the form $2m+1$ and is odd.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.2</span>Prove: if $n^2$ is even, then $n$ is even.</p>
+<ol class="wp-steps">
+<li><b>Choose the method.</b> A direct proof is awkward: from $n^2=2m$ we can't easily get at $n$. Use the contrapositive: "if $n$ is odd then $n^2$ is odd".</li>
+<li>That is exactly Problem 4.1.</li>
+<li>A statement and its contrapositive are equivalent, so the original holds.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.3</span>Prove that $\sqrt2$ is irrational.</p>
+<ol class="wp-steps">
+<li><b>Contradiction.</b> Suppose $\sqrt2=\frac pq$ with integers $p,q$, $q\ne0$, in lowest terms (no common factor).</li>
+<li>Square both sides: $p^2=2q^2$, so $p^2$ is even, so $p$ is even by Problem 4.2. Write $p=2r$.</li>
+<li>Then $4r^2=2q^2$, so $q^2=2r^2$ is even, and $q$ is even.</li>
+<li>Both $p$ and $q$ are even, contradicting "lowest terms". So $\sqrt2$ is irrational.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.4</span>Prove by induction that $\sum_{i=1}^n i=\frac{n(n+1)}2$ for all $n\ge1$.</p>
+<ol class="wp-steps">
+<li><b>Base case</b> $n=1$: the left side is $1$, the right side is $\frac{1\cdot2}2=1$. ✓</li>
+<li><b>Hypothesis:</b> assume $\sum_{i=1}^n i=\frac{n(n+1)}2$ for some $n\ge1$. <b>Target:</b> $\sum_{i=1}^{n+1}i=\frac{(n+1)(n+2)}2$.</li>
+<li>Split off the last term: $\sum_{i=1}^{n+1}i=\sum_{i=1}^{n}i+(n+1)=\frac{n(n+1)}2+(n+1)$, using the hypothesis.</li>
+<li>Factor out $(n+1)$: $=(n+1)\bigl(\frac n2+1\bigr)=\frac{(n+1)(n+2)}2$. ✓ By induction it holds for all $n\ge1$.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.5</span>Prove that $2^n\gt n^2$ for all $n\ge5$.</p>
+<ol class="wp-steps">
+<li><b>Base case</b> $n=5$: $32\gt25$. ✓ (It fails at $n=4$, where $16=16$, which is why the statement starts at 5.)</li>
+<li><b>Step:</b> assume $2^n\gt n^2$ with $n\ge5$. Then $2^{n+1}=2\cdot2^n\gt2n^2$.</li>
+<li>We need $2n^2\ge(n+1)^2$, i.e. $n^2\ge2n+1$, i.e. $(n-1)^2\ge2$. That holds for $n\ge3$, so certainly for $n\ge5$.</li>
+<li>Hence $2^{n+1}\gt2n^2\ge(n+1)^2$. ✓</li></ol>
+<p class="wp-ans">True for all $n\ge5$. For inequalities, the step usually needs an extra estimate that uses $n\ge n_0$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.6</span>Write the negation of "$a_n\to l$", that is, of $\forall\epsilon\gt0\ \exists N\ \forall n\gt N:\ |a_n-l|\lt\epsilon$.</p>
+<ol class="wp-steps">
+<li>Swap each quantifier, working left to right: $\exists\epsilon\gt0\ \forall N\ \exists n\gt N$.</li>
+<li>Negate the inner condition: $|a_n-l|\ge\epsilon$.</li>
+<li>In words: there is a fixed tolerance $\epsilon$ such that, however far out you go, some later term is at least $\epsilon$ away from $l$. This is what you prove to show $a_n\not\to l$.</li></ol>
+<p class="wp-ans">$\exists\epsilon\gt0\ \forall N\ \exists n\gt N:\ |a_n-l|\ge\epsilon$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 4.7</span>True or false: $n^2+n+41$ is prime for every $n\in\mathbb N$.</p>
+<ol class="wp-steps">
+<li>Test small values: $41,43,47,53,61,\dots$ are all prime. That is evidence, not proof.</li>
+<li>Look for a value where the expression obviously factors. At $n=40$: $40^2+40+41=40(40+1)+41=41\cdot40+41=41^2$.</li></ol>
+<p class="wp-ans">False: $n=40$ gives $1681=41^2$.</p></div>
+
+<h3 id="pr-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>What is the difference between the converse and the contrapositive?</summary><div><p>For $P\Rightarrow Q$: the <b>contrapositive</b> is $\neg Q\Rightarrow\neg P$, which is equivalent. The <b>converse</b> is $Q\Rightarrow P$, which is a different statement. "If it is a square, it is a rectangle" is true; its converse "if it is a rectangle, it is a square" is false.</p></div></details>
+<details class="faq"><summary>When do I need strong induction?</summary><div><p>When $P(n+1)$ depends on earlier cases, not just $P(n)$. Examples: Fibonacci-type recurrences, which use $P(n)$ and $P(n-1)$, or "every $n\ge2$ is a product of primes", which uses $P(a)$ and $P(b)$ for a factorisation $n+1=ab$. Assume $P(k)$ for all $n_0\le k\le n$.</p></div></details>
+<details class="faq"><summary>Is "assume the conclusion and arrive at something true" a proof?</summary><div><p>No. From $1=2$ you can derive $0=0$ by multiplying by 0. Deriving a true statement from your claim proves nothing unless every step reverses (each step is an $\iff$). Work forwards from what you know.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Forgetting the base case, or checking it at the wrong $n_0$.</li>
+<li>In the induction step, assuming $P(n+1)$ (what you want to prove) instead of $P(n)$.</li>
+<li>Getting the quantifier order wrong: "$\exists N\ \forall\epsilon$" means something very different from "$\forall\epsilon\ \exists N$".</li>
+<li>Proving the converse by accident.</li></ul></div>
 <h3>Historical remarks</h3>
 <p>Proof began with the ancient Greeks, who turned mathematics from an experimental science into an intellectual one. <b>Thales of Miletus</b> is credited with the first proof: that a diameter divides a circle into two equal parts.</p>
 </section>
@@ -525,6 +815,92 @@ $$l-\epsilon\lt l_n\le a_n\le u_n\lt l+\epsilon\ \Rightarrow\ |a_n-l|\lt\epsilon
 </figure>
 <p><b>Why completeness holds for cuts.</b> Given a non-empty set $S$ of cuts that is bounded above, let $U=\bigcup_{A\in S}A$. Then $U$ is downward closed, non-empty, not all of $\mathbb Q$ (a bound $B$ leaves some $q\notin B$ outside), and has no maximum. So $U$ is a cut. It contains every $A\in S$, so it is an upper bound, and any upper bound $V$ contains every $A$ and hence $U$. So $U=\sup S$.</p>
 
+<h3 id="seq-methods">Methods: how to solve sequence problems <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · computing a limit</b><ol>
+<li><b>Ratio of polynomials or powers:</b> divide top and bottom by the dominant term of the <i>denominator</i>. Every $\frac1{n^k}\to0$ term disappears.</li>
+<li><b>Difference of roots</b> ($\sqrt{A}-\sqrt{B}$): multiply and divide by the conjugate $\sqrt A+\sqrt B$.</li>
+<li><b>Bounded times vanishing</b> ($\frac{\sin n}n$, $\frac{(-1)^n}{\sqrt n}$): sandwich between $\pm\frac1n$, $\pm\frac1{\sqrt n}$.</li>
+<li><b>Powers and factorials</b> ($\frac{n^5}{2^n}$, $\frac{3^n}{n!}$): ratio test. If $\bigl|\frac{a_{n+1}}{a_n}\bigr|\to L\lt1$ then $a_n\to0$.</li>
+<li><b>$(1+\frac an)^n$ shapes:</b> the standard limit $e^a$.</li>
+<li><b>Recursive $a_{n+1}=g(a_n)$:</b> show bounded and monotone (usually by induction), so it converges by completeness. Then let $n\to\infty$ in the recurrence: the limit satisfies $l=g(l)$.</li></ol></div>
+<div class="b how"><b class="t">Method · an $\epsilon$–$N$ proof</b><ol>
+<li><b>Rough:</b> simplify $|a_n-l|$ to a single fraction.</li>
+<li><b>Bound it</b> by something simpler that still goes to 0: make the numerator bigger, make the denominator smaller (e.g. $\frac5{n+3}\lt\frac5n$, $\frac{1}{n^2-n}\le\frac2{n^2}$ for $n\ge2$).</li>
+<li><b>Solve</b> "bound $\lt\epsilon$" for $n$ to get $N(\epsilon)$.</li>
+<li><b>Write it forwards:</b> "Given $\epsilon\gt0$, let $N=\dots$. For $n\gt N$, $|a_n-l|\le\dots\lt\epsilon$."</li></ol></div>
+<div class="b how"><b class="t">Method · showing divergence</b>Find two subsequences with different limits (even and odd terms are the usual choice). Or show the sequence is unbounded. Or show the terms do not get close together (not Cauchy).</div>
+
+<h3 id="seq-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.1</span>Find $\displaystyle\lim_{n\to\infty}\frac{3n^2+2n}{5n^2-7}$.</p>
+<ol class="wp-steps">
+<li><b>Type:</b> $\frac\infty\infty$, polynomials of the same degree. Divide top and bottom by $n^2$.</li>
+<li>$\dfrac{3+\frac2n}{5-\frac7{n^2}}$. As $n\to\infty$, $\frac2n\to0$ and $\frac7{n^2}\to0$.</li>
+<li>By the algebra of limits the quotient tends to $\frac{3+0}{5-0}$.</li></ol>
+<p class="wp-ans">$\frac35$. Shortcut: for equal degrees the limit is the ratio of the leading coefficients. If the top degree is lower, the limit is 0; if higher, the sequence diverges to $\pm\infty$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.2</span>Find $\lim_{n\to\infty}\bigl(\sqrt{n^2+n}-n\bigr)$.</p>
+<ol class="wp-steps">
+<li><b>Type:</b> $\infty-\infty$ with a root. Multiply by the conjugate over itself.</li>
+<li>$\dfrac{(\sqrt{n^2+n}-n)(\sqrt{n^2+n}+n)}{\sqrt{n^2+n}+n}=\dfrac{n^2+n-n^2}{\sqrt{n^2+n}+n}=\dfrac{n}{\sqrt{n^2+n}+n}$.</li>
+<li>Divide by $n$, using $\sqrt{n^2+n}/n=\sqrt{1+1/n}$: $\dfrac{1}{\sqrt{1+\frac1n}+1}\to\dfrac1{1+1}$.</li></ol>
+<p class="wp-ans">$\frac12$. Check numerically: $n=10^6$ gives $0.49999987\ldots$</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.3</span>Prove from the definition that $\dfrac{2n+1}{n+3}\to2$.</p>
+<ol class="wp-steps">
+<li><b>Simplify:</b> $\left|\dfrac{2n+1}{n+3}-2\right|=\left|\dfrac{2n+1-2n-6}{n+3}\right|=\dfrac5{n+3}$.</li>
+<li><b>Bound:</b> $\dfrac5{n+3}\lt\dfrac5n$.</li>
+<li><b>Solve</b> $\frac5n\lt\epsilon$: $n\gt\frac5\epsilon$. So take $N=\lceil5/\epsilon\rceil$.</li>
+<li><b>Write:</b> Let $\epsilon\gt0$ and $N=\lceil5/\epsilon\rceil$. For $n\gt N$: $\bigl|\frac{2n+1}{n+3}-2\bigr|=\frac5{n+3}\lt\frac5n\lt\frac5N\le\epsilon$. ∎</li></ol>
+<p class="wp-ans">For $\epsilon=0.01$: $N=500$. Indeed $a_{501}=\frac{1003}{504}\approx1.99008$, which is within $0.01$ of 2.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.4</span>Find $\lim\dfrac{\cos(n^2)}{\sqrt n}$.</p>
+<ol class="wp-steps">
+<li><b>Type:</b> bounded times vanishing. $\cos(n^2)$ jumps around, so don't try to compute it.</li>
+<li>$-1\le\cos(n^2)\le1$, so $-\frac1{\sqrt n}\le\frac{\cos(n^2)}{\sqrt n}\le\frac1{\sqrt n}$.</li>
+<li>Both bounds tend to $0$, so by the sandwich theorem the sequence tends to $0$.</li></ol>
+<p class="wp-ans">$0$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.5</span>Show that $\dfrac{n^5}{2^n}\to0$.</p>
+<ol class="wp-steps">
+<li><b>Type:</b> polynomial over exponential. Use the ratio test for sequences.</li>
+<li>$\dfrac{a_{n+1}}{a_n}=\dfrac{(n+1)^5}{2^{n+1}}\cdot\dfrac{2^n}{n^5}=\dfrac12\left(1+\frac1n\right)^5$.</li>
+<li>This tends to $\frac12\lt1$, so $a_n\to0$.</li></ol>
+<p class="wp-ans">$0$. Exponentials beat polynomials, however large the power.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.6</span>Let $a_1=1$ and $a_{n+1}=\sqrt{2+a_n}$. Show that $(a_n)$ converges and find its limit.</p>
+<ol class="wp-steps">
+<li><b>Explore:</b> $1,\ 1.732,\ 1.932,\ 1.983,\dots$ It looks increasing towards $2$.</li>
+<li><b>Bounded above by 2</b> (induction): $a_1=1\lt2$. If $a_n\lt2$ then $a_{n+1}=\sqrt{2+a_n}\lt\sqrt4=2$.</li>
+<li><b>Increasing:</b> $a_{n+1}^2-a_n^2=2+a_n-a_n^2=(2-a_n)(1+a_n)\gt0$, since $0\lt a_n\lt2$. Both terms are positive, so $a_{n+1}\gt a_n$.</li>
+<li>Increasing and bounded above, so it converges to some $l$ (monotone convergence, from completeness).</li>
+<li><b>Find $l$:</b> let $n\to\infty$ in $a_{n+1}=\sqrt{2+a_n}$ to get $l=\sqrt{2+l}$, so $l^2-l-2=0$ and $(l-2)(l+1)=0$. Since every $a_n\ge1$, we need $l\ge1$, so $l=2$.</li></ol>
+<p class="wp-ans">$a_n\to2$. Show convergence <i>before</i> solving $l=g(l)$. For $a_{n+1}=2a_n$, $a_1=1$, solving $l=2l$ gives $l=0$, which is wrong because the sequence diverges.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.7</span>Does $a_n=(-1)^n+\frac1n$ converge?</p>
+<ol class="wp-steps">
+<li><b>Even terms:</b> $a_{2k}=1+\frac1{2k}\to1$.</li>
+<li><b>Odd terms:</b> $a_{2k+1}=-1+\frac1{2k+1}\to-1$.</li>
+<li>If $a_n$ converged, every subsequence would have the same limit. These two differ.</li></ol>
+<p class="wp-ans">It diverges, although it is bounded. Bounded does not imply convergent.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 5.8</span>Find $\sup S$ and $\inf S$ for $S=\{1-\frac1n:n\ge1\}$. Are they attained?</p>
+<ol class="wp-steps">
+<li><b>List:</b> $0,\frac12,\frac23,\frac34,\dots$ The set is increasing towards $1$.</li>
+<li><b>$1$ is an upper bound:</b> $1-\frac1n\lt1$ for every $n$.</li>
+<li><b>It is the least upper bound:</b> given $\epsilon\gt0$, pick $n\gt\frac1\epsilon$. Then $1-\frac1n\gt1-\epsilon$, so no number below 1 is an upper bound.</li>
+<li><b>Inf:</b> the smallest element is $0$ (at $n=1$), so $\inf S=\min S=0$.</li></ol>
+<p class="wp-ans">$\sup S=1$ (not attained, so there is no maximum); $\inf S=0$ (attained, so it is the minimum).</p></div>
+
+<h3 id="seq-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Bounded and convergent: which implies which?</summary><div><p>Convergent implies bounded. Bounded does <b>not</b> imply convergent: $(-1)^n$ is a counterexample. Bounded <i>and monotone</i> does imply convergent. Every bounded sequence has a convergent subsequence (Bolzano–Weierstrass).</p></div></details>
+<details class="faq"><summary>What if the ratio $|a_{n+1}/a_n|$ tends to 1?</summary><div><p>The test says nothing. Both $\frac1n$ (converges) and $n$ (diverges) have ratio tending to 1. Use another method: dominant terms, sandwich or a direct estimate.</p></div></details>
+<details class="faq"><summary>How do I choose $N$? Does it have to be the smallest?</summary><div><p>Any $N$ that works is fine, so you can be generous. You may bound crudely, e.g. use $\frac5{n+3}\lt\frac5n$, to make solving for $n$ easy. $N$ may depend on $\epsilon$ (and on $l$), but never on $n$.</p></div></details>
+<details class="faq"><summary>What are the standard limits I can quote?</summary><div><p>$\frac1{n^p}\to0$ for $p\gt0$; $r^n\to0$ for $|r|\lt1$; $n^{1/n}\to1$; $c^{1/n}\to1$ for $c\gt0$; $\frac{n^k}{c^n}\to0$ for $c\gt1$; $\frac{c^n}{n!}\to0$; $(1+\frac an)^n\to e^a$.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Treating $\infty-\infty$ or $\frac\infty\infty$ as 0 or 1. They are indeterminate and need algebra.</li>
+<li>Choosing $N$ in terms of $n$, or choosing $\epsilon$ yourself. $\epsilon$ is given to you.</li>
+<li>Solving $l=g(l)$ for a recursive sequence without first proving it converges.</li>
+<li>Dividing by the highest power of the <i>numerator</i> when the denominator has a higher degree. That still works, but you then get a $\frac{\text{finite}}{\infty}$ form that you have to recognise.</li></ul></div>
 <h3>Historical remarks</h3>
 <p><b>Zeno of Elea</b> (c. 495–430 BCE): Achilles gives a tortoise a 100 m head start. When he reaches where it was, it has moved on a little; when he covers that, it has moved again. He is always still behind. The resolution is that the sum of infinitely many terms need not be infinite. Eudoxus and <b>Archimedes</b> used infinite sequences of approximations (the method of exhaustion) for areas and volumes; Archimedes summed a geometric series. Newton worked with series from 1669. Euler summed even divergent series; Lagrange (1797) and Gauss (1813) demanded rigour. The modern "for any $\epsilon$ there is an $N$" definition is due to <b>Bolzano</b> (1816) and <b>Weierstrass</b> (1870s). Bolzano also saw how to avoid needing the limit in advance, using an idea of <b>Cauchy</b> (1789–1857). The sandwich idea goes back to Archimedes and Eudoxus computing $\pi$.</p>
 </section>
@@ -596,6 +972,84 @@ $$l-\epsilon\lt l_n\le a_n\le u_n\lt l+\epsilon\ \Rightarrow\ |a_n-l|\lt\epsilon
 <p>Left: the function with its $\epsilon$-band at $x_0$ and the widest strip that keeps the graph inside. Right: that largest $\delta$ plotted for every $x_0$.</p>
 <p class="note">For $x^2$ on a closed interval the curve of allowed $\delta$ stays above a positive floor, and that floor is the single $\delta$ that works everywhere. For $1/x$ on $(0,1]$ (Exercise 16) the allowed $\delta$ collapses to $0$ as $x_0\to0$: continuous at each point, but not uniformly.</p>
 </figure>
+<h3 id="cont-methods">Methods: limits and continuity in practice <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · evaluating $\lim_{x\to a}f(x)$</b><ol>
+<li><b>Substitute $x=a$.</b> A number means you are done (if $f$ is continuous there). $\frac c0$ with $c\ne0$ means it blows up, so check the signs from each side. $\frac00$ means keep going.</li>
+<li><b>Factor and cancel</b> the common factor $(x-a)$.</li>
+<li><b>Rationalise</b> roots with the conjugate.</li>
+<li><b>Standard limits</b> $\frac{\sin x}x\to1$, $\frac{e^x-1}x\to1$, $\frac{\ln(1+x)}x\to1$, after rescaling: $\frac{\sin3x}x=3\cdot\frac{\sin3x}{3x}$.</li>
+<li><b>Sandwich</b> for $x\sin\frac1x$-type expressions.</li>
+<li><b>L'Hôpital or Taylor</b> as a last resort (see Differentiation).</li></ol></div>
+<div class="b how"><b class="t">Method · is $f$ continuous at $a$? (piecewise functions)</b><ol>
+<li>Compute $f(a)$ using the piece that includes $a$.</li>
+<li>Compute $\lim_{x\to a^-}f(x)$ using the left piece and $\lim_{x\to a^+}f(x)$ using the right piece.</li>
+<li>$f$ is continuous at $a$ iff all three are equal. To find an unknown parameter, set them equal and solve.</li></ol></div>
+<div class="b how"><b class="t">Method · show an equation has a root (IVT)</b><ol>
+<li>Rewrite as $g(x)=0$ with $g$ continuous on $[a,b]$. Say why it is continuous (sums, products, compositions of continuous functions).</li>
+<li>Find $a,b$ with $g(a)$ and $g(b)$ of opposite signs. Try $0$, $\pm1$ and simple values.</li>
+<li>By the IVT there is $c\in(a,b)$ with $g(c)=0$. For <b>uniqueness</b>, show $g$ is strictly monotone (e.g. $g'\gt0$).</li>
+<li>To <b>approximate</b> $c$, use bisection: check the sign at the midpoint and keep the half that still has a sign change.</li></ol></div>
+
+<h3 id="cont-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.1</span>Find $\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}$.</p>
+<ol class="wp-steps">
+<li>Substituting gives $\frac00$, so the expression needs simplifying.</li>
+<li>Factor: $\frac{(x-2)(x+2)}{x-2}=x+2$ for $x\ne2$. The limit never looks at $x=2$ itself, so cancelling is allowed.</li>
+<li>$x+2\to4$.</li></ol>
+<p class="wp-ans">$4$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.2</span>Find $\displaystyle\lim_{x\to0}\frac{\sqrt{1+x}-1}{x}$.</p>
+<ol class="wp-steps">
+<li>$\frac00$ with a root, so use the conjugate: multiply top and bottom by $\sqrt{1+x}+1$.</li>
+<li>Top: $(1+x)-1=x$. So the expression becomes $\frac{x}{x(\sqrt{1+x}+1)}=\frac1{\sqrt{1+x}+1}$.</li>
+<li>Now substitute $x=0$: $\frac1{1+1}$.</li></ol>
+<p class="wp-ans">$\frac12$. This is also the derivative of $\sqrt{x}$ at $x=1$. Many limits are derivatives in disguise.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.3</span>Find $\displaystyle\lim_{x\to0}\frac{\sin 3x}{x}$ and $\displaystyle\lim_{x\to0}\frac{\tan x}{x}$.</p>
+<ol class="wp-steps">
+<li>Rescale to match the standard limit: $\frac{\sin3x}{x}=3\cdot\frac{\sin3x}{3x}$. As $x\to0$, $u=3x\to0$ and $\frac{\sin u}u\to1$.</li>
+<li>So the first limit is $3$.</li>
+<li>$\frac{\tan x}x=\frac{\sin x}{x}\cdot\frac1{\cos x}\to1\cdot1=1$.</li></ol>
+<p class="wp-ans">$3$ and $1$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.4</span>Find $k$ so that $f(x)=\begin{cases}kx+1,&x\le2\\ x^2,&x\gt2\end{cases}$ is continuous everywhere.</p>
+<ol class="wp-steps">
+<li>Each piece is a polynomial, so the only point to check is the join $x=2$.</li>
+<li>$f(2)=2k+1$, and the left limit is also $2k+1$. The right limit is $\lim_{x\to2^+}x^2=4$.</li>
+<li>Set them equal: $2k+1=4$, so $k=\frac32$.</li></ol>
+<p class="wp-ans">$k=\frac32$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.5</span>Show that $x^3+x-1=0$ has exactly one real solution, and locate it to within $0.125$.</p>
+<ol class="wp-steps">
+<li>$g(x)=x^3+x-1$ is a polynomial, so it is continuous. $g(0)=-1\lt0$ and $g(1)=1\gt0$.</li>
+<li>By the IVT there is a root in $(0,1)$.</li>
+<li><b>Uniqueness:</b> $g'(x)=3x^2+1\gt0$, so $g$ is strictly increasing and crosses zero only once.</li>
+<li><b>Bisection:</b> $g(0.5)=-0.375\lt0$, so the root is in $(0.5,1)$. $g(0.75)=0.171875\gt0$, so it is in $(0.5,0.75)$. $g(0.625)\approx-0.131\lt0$, so it is in $(0.625,0.75)$.</li></ol>
+<p class="wp-ans">There is exactly one root, in $(0.625,0.75)$; the true value is $\approx0.6823$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.6</span>Prove with $\epsilon$–$\delta$ that $\lim_{x\to2}x^2=4$.</p>
+<ol class="wp-steps">
+<li><b>Rough:</b> $|x^2-4|=|x-2|\,|x+2|$. The factor $|x+2|$ is not constant, so bound it.</li>
+<li>Insist $\delta\le1$. Then $|x-2|\lt1$ means $1\lt x\lt3$, so $|x+2|\lt5$.</li>
+<li>Then $|x^2-4|\lt5|x-2|$. This is less than $\epsilon$ if $|x-2|\lt\epsilon/5$.</li>
+<li><b>Write:</b> given $\epsilon\gt0$, let $\delta=\min(1,\epsilon/5)$. If $0\lt|x-2|\lt\delta$ then $|x^2-4|=|x-2||x+2|\lt\delta\cdot5\le\epsilon$. ∎</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 6.7</span>Does $\lim_{x\to0}\frac{|x|}{x}$ exist? Is $f(x)=x\sin\frac1x$ (with $f(0)=0$) continuous at $0$?</p>
+<ol class="wp-steps">
+<li>For $x\gt0$, $\frac{|x|}x=1$; for $x\lt0$, it is $-1$. The one-sided limits are $1$ and $-1$.</li>
+<li>They differ, so the limit does not exist.</li>
+<li>For $f$: $|x\sin\frac1x|\le|x|\to0$, so by the sandwich theorem $\lim_{x\to0}f(x)=0=f(0)$.</li></ol>
+<p class="wp-ans">The first limit does not exist; $f$ is continuous at 0.</p></div>
+
+<h3 id="cont-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Is $\frac1x$ continuous?</summary><div><p>Yes, at every point of its domain $\mathbb R\setminus\{0\}$. It is not defined at 0, so the question of continuity at 0 does not arise. It also cannot be extended continuously to 0, because the one-sided limits are $\pm\infty$.</p></div></details>
+<details class="faq"><summary>Continuity vs differentiability?</summary><div><p>Differentiable implies continuous. The converse fails: $|x|$ is continuous at 0 but has a corner there, so it is not differentiable.</p></div></details>
+<details class="faq"><summary>When must a function attain a maximum?</summary><div><p>When it is continuous on a <b>closed, bounded</b> interval $[a,b]$ (extreme value theorem). Drop any one condition and it can fail: $x$ on $(0,1)$, $x$ on $[0,\infty)$, or a function with a jump.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Using the IVT without checking continuity on the whole closed interval. $\frac1x$ changes sign on $[-1,1]$ but has no root.</li>
+<li>Saying "plug in and get $\frac00$, so the limit is undefined". $\frac00$ means "more work needed".</li>
+<li>Forgetting one-sided limits for $|x|$, $\sqrt x$ and piecewise functions.</li>
+<li>In $\epsilon$–$\delta$ proofs, letting $\delta$ depend on $x$.</li></ul></div>
 </section>
 <section class="ch" id="ch-integration" data-t="Integration">
 <header>
@@ -657,6 +1111,91 @@ The limit does not depend on where in the subintervals we sample, so $\int_0^2x^
 <p>Left: the region being integrated, up to a movable cut-off. Right: the area so far, as a function of the cut-off.</p>
 <p class="note">$1/x^2$ and $1/x$ look alike, and both tend to $0$. Only the area under $1/x^2$ levels off (at $1$); the area under $1/x$ grows like $\ln x$ without bound. The same split reappears for series in the next chapter.</p>
 </figure>
+<h3 id="int-methods">Methods: computing integrals <span class="ad c4">Solve</span></h3>
+<p>The Riemann integral is <i>defined</i> by sums. In practice you <i>compute</i> it with an antiderivative, using the fundamental theorem of calculus (Chapter 9): if $F'=f$ and $f$ is continuous, then $\int_a^bf(x)\,dx=F(b)-F(a)$.</p>
+<div class="b how"><b class="t">Method · from the definition (upper and lower sums)</b><ol>
+<li>Split $[a,b]$ into $n$ equal parts of width $h=\frac{b-a}n$, with points $x_i=a+ih$.</li>
+<li>If $f$ is increasing, the minimum on each piece is at the left end and the maximum at the right: $L_n=h\sum_{i=0}^{n-1}f(x_i)$, $U_n=h\sum_{i=1}^{n}f(x_i)$. (Swap them if $f$ is decreasing.)</li>
+<li>Evaluate the sums with $\sum i=\frac{n(n+1)}2$, $\sum i^2=\frac{n(n+1)(2n+1)}6$.</li>
+<li>Let $n\to\infty$. If $L_n$ and $U_n$ have the same limit, that is the integral.</li></ol></div>
+<div class="b how"><b class="t">Method · substitution</b><ol>
+<li>Spot an inner function $u=g(x)$ whose derivative $g'(x)$ appears (up to a constant) as a factor.</li>
+<li>Write $du=g'(x)\,dx$ and replace everything with $u$. No $x$ may remain.</li>
+<li><b>Change the limits:</b> $x=a\mapsto u=g(a)$, $x=b\mapsto u=g(b)$. Then you never go back to $x$.</li></ol></div>
+<div class="b how"><b class="t">Method · integration by parts</b>$\displaystyle\int_a^bu\,v'\,dx=\bigl[uv\bigr]_a^b-\int_a^bu'\,v\,dx$. Choose $u$ as the factor that gets simpler when you differentiate it: logs and polynomials first, exponentials and trig last (LIATE). If $\ln x$ appears alone, use $u=\ln x$, $v'=1$.</div>
+<div class="b how"><b class="t">Method · partial fractions</b><ol>
+<li>If the degree of the top is at least the degree of the bottom, do polynomial division first.</li>
+<li>Factor the denominator. Write $\frac{p(x)}{(x-a)(x-b)}=\frac A{x-a}+\frac B{x-b}$. A repeated factor $(x-a)^2$ needs both $\frac A{x-a}$ and $\frac B{(x-a)^2}$.</li>
+<li>Find $A,B$ by multiplying out and substituting $x=a$, $x=b$ (the cover-up method).</li>
+<li>Integrate each term to a $\ln|\cdot|$ or a power.</li></ol></div>
+<div class="b how"><b class="t">Method · improper integrals</b><ol>
+<li>Find the problem: an infinite limit, or a point where $f$ blows up. Check <i>inside</i> the interval too.</li>
+<li>Replace it with a variable: $\int_1^\infty f=\lim_{t\to\infty}\int_1^tf$, or $\int_0^1 f=\lim_{s\to0^+}\int_s^1f$. If the bad point is inside, split there.</li>
+<li>The integral converges iff each limit is finite. Compare with the benchmarks $\int_1^\infty x^{-p}$ ($p\gt1$) and $\int_0^1x^{-p}$ ($p\lt1$).</li></ol></div>
+
+<h3 id="int-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.1</span>Use upper and lower sums with $n$ equal parts to show $\int_0^1x^2\,dx=\frac13$.</p>
+<ol class="wp-steps">
+<li>$h=\frac1n$, $x_i=\frac in$. Since $x^2$ is increasing on $[0,1]$, the upper sum uses right endpoints: $U_n=\sum_{i=1}^n\frac1n\cdot\frac{i^2}{n^2}=\frac1{n^3}\sum_{i=1}^ni^2$.</li>
+<li>$U_n=\frac1{n^3}\cdot\frac{n(n+1)(2n+1)}6=\frac{(n+1)(2n+1)}{6n^2}\to\frac{2}{6}=\frac13$.</li>
+<li>The lower sum uses left endpoints: $L_n=\frac1{n^3}\sum_{i=0}^{n-1}i^2=\frac{(n-1)(2n-1)}{6n^2}\to\frac13$.</li>
+<li>$L_n\le\int\le U_n$ and both bounds tend to $\frac13$.</li></ol>
+<p class="wp-ans">$\frac13$. As a check, $U_n-L_n=\frac1n\bigl(f(1)-f(0)\bigr)=\frac1n\to0$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.2</span>Evaluate $\int_0^2(3x^2-2x+1)\,dx$.</p>
+<ol class="wp-steps">
+<li>Antiderivative term by term: $F(x)=x^3-x^2+x$.</li>
+<li>$F(2)-F(0)=(8-4+2)-0$.</li></ol>
+<p class="wp-ans">$6$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.3</span>Evaluate $\int_0^1 2x\,e^{x^2}\,dx$.</p>
+<ol class="wp-steps">
+<li><b>Spot it:</b> the inner function is $x^2$ and its derivative $2x$ is right there. Let $u=x^2$, so $du=2x\,dx$.</li>
+<li><b>Limits:</b> $x=0\mapsto u=0$, $x=1\mapsto u=1$.</li>
+<li>$\int_0^1e^u\,du=\bigl[e^u\bigr]_0^1=e-1$.</li></ol>
+<p class="wp-ans">$e-1\approx1.718$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.4</span>Evaluate $\int_0^\pi x\sin x\,dx$ and find $\int x\ln x\,dx$.</p>
+<ol class="wp-steps">
+<li><b>First:</b> a product of algebraic and trig factors, so use parts with $u=x$ (it simplifies) and $v'=\sin x$, $v=-\cos x$.</li>
+<li>$\bigl[-x\cos x\bigr]_0^\pi+\int_0^\pi\cos x\,dx=(-\pi\cos\pi-0)+\bigl[\sin x\bigr]_0^\pi=\pi+0=\pi$.</li>
+<li><b>Second:</b> log beats algebraic in LIATE, so take $u=\ln x$, $v'=x$, $v=\frac{x^2}2$.</li>
+<li>$\frac{x^2}2\ln x-\int\frac{x^2}2\cdot\frac1x\,dx=\frac{x^2}2\ln x-\frac{x^2}4+C$.</li>
+<li><b>Check by differentiating:</b> $x\ln x+\frac x2-\frac x2=x\ln x$. ✓</li></ol>
+<p class="wp-ans">$\pi$; $\ \frac{x^2}{2}\ln x-\frac{x^2}{4}+C$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.5</span>Evaluate $\int_2^3\frac{dx}{x^2-1}$.</p>
+<ol class="wp-steps">
+<li>Factor: $x^2-1=(x-1)(x+1)$. Write $\frac1{(x-1)(x+1)}=\frac A{x-1}+\frac B{x+1}$.</li>
+<li>Cover-up: at $x=1$, $A=\frac1{2}$; at $x=-1$, $B=\frac1{-2}$. So $\frac12\left(\frac1{x-1}-\frac1{x+1}\right)$.</li>
+<li>Integrate: $\frac12\bigl[\ln|x-1|-\ln|x+1|\bigr]_2^3=\frac12\bigl[(\ln2-\ln4)-(\ln1-\ln3)\bigr]$.</li>
+<li>$=\frac12(\ln\tfrac12+\ln3)=\frac12\ln\frac32$.</li></ol>
+<p class="wp-ans">$\frac12\ln\frac32\approx0.2027$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.6</span>Decide whether these converge, and evaluate them where they do: (a) $\int_1^\infty\frac{dx}{x^2}$, (b) $\int_1^\infty\frac{dx}{x}$, (c) $\int_0^1\frac{dx}{\sqrt x}$, (d) $\int_0^\infty xe^{-x}dx$.</p>
+<ol class="wp-steps">
+<li>(a) $\int_1^t x^{-2}dx=1-\frac1t\to1$. It converges to $1$.</li>
+<li>(b) $\int_1^t\frac{dx}x=\ln t\to\infty$. It diverges, even though $\frac1x\to0$.</li>
+<li>(c) The blow-up is at $0$: $\int_s^1x^{-1/2}dx=2-2\sqrt s\to2$. It converges to $2$.</li>
+<li>(d) By parts on $[0,t]$: $\bigl[-xe^{-x}\bigr]_0^t+\int_0^te^{-x}dx=-te^{-t}+1-e^{-t}\to1$, since $te^{-t}\to0$.</li></ol>
+<p class="wp-ans">(a) 1 &nbsp; (b) diverges &nbsp; (c) 2 &nbsp; (d) 1.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 7.7</span>Find the area enclosed between $y=x$ and $y=x^2$.</p>
+<ol class="wp-steps">
+<li><b>Intersections:</b> $x=x^2$ gives $x=0$ and $x=1$.</li>
+<li><b>Which is on top?</b> At $x=\frac12$: $\frac12\gt\frac14$, so $y=x$ is above on $(0,1)$.</li>
+<li>Area $=\int_0^1(x-x^2)\,dx=\frac12-\frac13$.</li></ol>
+<p class="wp-ans">$\frac16$. For a total area (not a signed one), split where the curves cross and integrate $|{\rm top}-{\rm bottom}|$ on each piece.</p></div>
+
+<h3 id="int-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Is $\int_{-1}^1\frac{dx}{x^2}=\bigl[-\frac1x\bigr]_{-1}^1=-2$?</summary><div><p>No. $\frac1{x^2}$ blows up at $0$, inside the interval, so the fundamental theorem doesn't apply. Split at 0: $\int_0^1x^{-2}dx$ diverges, so the whole integral diverges. A negative answer for a positive integrand is the warning sign.</p></div></details>
+<details class="faq"><summary>Which functions are Riemann integrable?</summary><div><p>Continuous functions on $[a,b]$, monotone functions on $[a,b]$, and bounded functions with finitely many discontinuities. Not integrable: unbounded functions on a finite interval (those need an improper integral), and the indicator function of the rationals, whose lower sum is always 0 and upper sum always 1.</p></div></details>
+<details class="faq"><summary>Do I need $+C$?</summary><div><p>For indefinite integrals, yes: antiderivatives are only unique up to a constant. In a definite integral the constant cancels in $F(b)-F(a)$.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>In substitution, keeping the old $x$-limits after changing to $u$.</li>
+<li>Forgetting the inner-derivative factor: $\int e^{3x}dx=\frac13e^{3x}+C$, not $e^{3x}$.</li>
+<li>Confusing signed area with area: $\int_0^{2\pi}\sin x\,dx=0$, but the area between the curve and the axis is $4$.</li>
+<li>$\int\frac1x\,dx=\ln|x|$, with the absolute value.</li></ul></div>
 </section>
 <section class="ch" id="ch-series" data-t="Series">
 <header>
@@ -794,6 +1333,64 @@ each a real number or $\pm\infty$. They always exist.</div>
 <p><b>24.</b> $\sum1/n^2$, $\sum(-1)^{n+1}/n$, $\sum1/n$ all have $\limsup|a_n|^{1/n}=1$ (because $n^{1/n}\to1$), yet they converge absolutely, converge conditionally, and diverge.</p>
 <p><b>25.</b> $a_n=\bigl(\frac n{n+1}\bigr)^{n^2}4^n$ has $a_n^{1/n}=4\bigl(1+\frac1n\bigr)^{-n}\to4/e\approx1.47\gt1$: diverges.</p>
 <p><b>26.</b> Take $a_n=2^{-n+(-1)^n}$: then $a_n^{1/n}\to\frac12$, while $a_{n+1}/a_n$ alternates between $\frac18$ and $2$ and has no limit. (It is one of the choices in the lab above.)</p></div></details>
+<h3 id="ser-methods">Methods: deciding convergence and finding sums <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · the convergence checklist</b><ol>
+<li><b>$a_n\not\to0$?</b> Then it diverges. Stop.</li>
+<li><b>Standard form?</b> Geometric ($|r|\lt1$), $p$-series ($p\gt1$), telescoping.</li>
+<li><b>Factorials or $c^n$?</b> Ratio test.</li>
+<li><b>Everything raised to the power $n$?</b> Root test.</li>
+<li><b>Rational or algebraic in $n$?</b> Keep the dominant terms to guess a $p$-series, then use comparison or limit comparison.</li>
+<li><b>Signs change?</b> Test $\sum|a_n|$ first. If that diverges and the signs alternate, try the alternating series test.</li></ol>
+<p style="margin:6px 0 0">The full flowchart is in the <a href="#toolkit/tk-series">toolkit</a>.</p></div>
+<div class="b how"><b class="t">Method · finding the sum</b><ul>
+<li><b>Geometric:</b> $\text{sum}=\frac{\text{first term}}{1-r}$. Watch the starting index.</li>
+<li><b>Telescoping:</b> use partial fractions to write $a_n=b_n-b_{n+1}$ (or $b_n-b_{n+2}$). Then $S_N=b_1-b_{N+1}$ (plus a few more surviving terms). Take $N\to\infty$.</li>
+<li><b>Known power series at a point:</b> $\sum\frac1{n!}=e$, $\sum\frac{(-1)^{n+1}}n=\ln2$, $\sum nx^{n}=\frac{x}{(1-x)^2}$.</li></ul></div>
+
+<h3 id="ser-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 8.1</span>Find $\displaystyle\sum_{n=0}^\infty3\left(\tfrac25\right)^n$ and $\displaystyle\sum_{n=2}^\infty\frac{1}{3^n}$.</p>
+<ol class="wp-steps">
+<li>First: geometric with $r=\frac25$, $|r|\lt1$, first term $3$. Sum $=\frac{3}{1-2/5}=\frac3{3/5}=5$.</li>
+<li>Second: $r=\frac13$, but the first term (at $n=2$) is $\frac19$. Sum $=\frac{1/9}{1-1/3}=\frac{1/9}{2/3}=\frac16$.</li></ol>
+<p class="wp-ans">$5$ and $\frac16$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 8.2</span>Find $\displaystyle\sum_{n=1}^\infty\frac1{n(n+2)}$.</p>
+<ol class="wp-steps">
+<li><b>Partial fractions:</b> $\frac1{n(n+2)}=\frac12\left(\frac1n-\frac1{n+2}\right)$.</li>
+<li><b>Write out the partial sum:</b> $S_N=\frac12\bigl[(1-\frac13)+(\frac12-\frac14)+(\frac13-\frac15)+\cdots+(\frac1N-\frac1{N+2})\bigr]$.</li>
+<li>Everything cancels except the first two positives and the last two negatives: $S_N=\frac12\left(1+\frac12-\frac1{N+1}-\frac1{N+2}\right)$.</li>
+<li>$N\to\infty$: $S_N\to\frac12\cdot\frac32$.</li></ol>
+<p class="wp-ans">$\frac34$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 8.3</span>Decide convergence: (a) $\sum\frac{n}{n+1}$ &nbsp; (b) $\sum\frac{1}{n^2+3n}$ &nbsp; (c) $\sum\frac{2n+1}{n^3+1}$ &nbsp; (d) $\sum\frac{1}{2n-1}$.</p>
+<ol class="wp-steps">
+<li>(a) $\frac n{n+1}\to1\ne0$. It <b>diverges</b> by the divergence test.</li>
+<li>(b) $\frac1{n^2+3n}\le\frac1{n^2}$, and $\sum\frac1{n^2}$ converges, so it <b>converges</b> by comparison (smaller than a convergent series).</li>
+<li>(c) The dominant terms give $\frac{2n}{n^3}=\frac2{n^2}$. Limit comparison with $b_n=\frac1{n^2}$: $\frac{a_n}{b_n}=\frac{2n^3+n^2}{n^3+1}\to2\in(0,\infty)$. It <b>converges</b>.</li>
+<li>(d) The dominant term gives $\frac1{2n}$. Limit comparison with $\frac1n$: ratio $\frac{n}{2n-1}\to\frac12$. Since $\sum\frac1n$ diverges, this <b>diverges</b>.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 8.4</span>Decide convergence: (a) $\sum\frac{3^n}{n!}$ &nbsp; (b) $\sum\frac{n^2}{2^n}$ &nbsp; (c) $\sum\left(\frac{n}{2n+1}\right)^n$.</p>
+<ol class="wp-steps">
+<li>(a) Factorial, so use the ratio test: $\frac{a_{n+1}}{a_n}=\frac{3^{n+1}}{(n+1)!}\cdot\frac{n!}{3^n}=\frac3{n+1}\to0\lt1$. It <b>converges</b> (to $e^3-1$ from $n=1$, in fact).</li>
+<li>(b) Ratio: $\frac{(n+1)^2}{2^{n+1}}\cdot\frac{2^n}{n^2}=\frac12\left(1+\frac1n\right)^2\to\frac12\lt1$. It <b>converges</b>.</li>
+<li>(c) The whole term is to the power $n$, so use the root test: $|a_n|^{1/n}=\frac{n}{2n+1}\to\frac12\lt1$. It <b>converges</b>.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 8.5</span>Do $\sum\frac{(-1)^{n+1}}{n}$ and $\sum\frac{\sin n}{n^2}$ converge? Absolutely?</p>
+<ol class="wp-steps">
+<li>First series: $\sum\left|\frac{(-1)^{n+1}}n\right|=\sum\frac1n$ diverges, so it is <b>not</b> absolutely convergent.</li>
+<li>But the signs alternate, $\frac1n$ decreases, and $\frac1n\to0$, so the alternating series test gives convergence. It is <b>conditionally convergent</b> (to $\ln2$).</li>
+<li>Second series: $\left|\frac{\sin n}{n^2}\right|\le\frac1{n^2}$, and $\sum\frac1{n^2}$ converges, so it is <b>absolutely convergent</b> and therefore convergent.</li></ol></div>
+
+<h3 id="ser-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>The terms tend to 0. Doesn't that mean it converges?</summary><div><p>No. $a_n\to0$ is <i>necessary</i>, not sufficient. $\sum\frac1n$ diverges: group the terms as $1+\frac12+(\frac13+\frac14)+(\frac15+\cdots+\frac18)+\cdots$, and each group is at least $\frac12$.</p></div></details>
+<details class="faq"><summary>What is the difference between a sequence and a series converging?</summary><div><p>A sequence $(a_n)$ converges if the terms settle. A series $\sum a_n$ converges if the <i>partial sums</i> $S_N=a_1+\cdots+a_N$ settle. $a_n=1$ is a convergent sequence, but $\sum1$ diverges.</p></div></details>
+<details class="faq"><summary>The ratio test gave $L=1$. Now what?</summary><div><p>The test is inconclusive. That usually happens with rational functions of $n$, where comparison with a $p$-series is the right tool anyway.</p></div></details>
+<details class="faq"><summary>Can I rearrange or regroup the terms?</summary><div><p>Only safely for absolutely convergent series. A conditionally convergent series can be rearranged to sum to any number you like (Riemann's rearrangement theorem).</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Comparing in the wrong direction. "Bigger than convergent" says nothing.</li>
+<li>Forgetting the starting index in the geometric formula.</li>
+<li>Dropping the absolute values in the ratio test when terms can be negative.</li>
+<li>Concluding "converges" from the ratio test when $L=1$.</li></ul></div>
 </section>
 <section class="ch" id="ch-differentiation" data-t="Differentiation">
 <header>
@@ -879,6 +1476,88 @@ $$|E_n|\le\max_{y\text{ between }x_0\text{ and }x}\left|\frac{f^{(n)}(y)}{n!}\ri
 <p>Top: $f$, with the area from $a$ to $y$ shaded and a thin extra strip of width $h$. Bottom: the area function $F(y)$.</p>
 <p class="note">The extra strip has area about $f(y)\cdot h$, so $\frac{F(y+h)-F(y)}h\approx f(y)$: the slope of the bottom curve at $y$ equals the height of the top curve at $y$. Where $f$ is negative, $F$ goes down.</p>
 </figure>
+<h3 id="diff-methods">Methods: derivatives in practice <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · differentiating anything</b><ol>
+<li><b>Simplify first:</b> expand, write roots as powers ($\sqrt x=x^{1/2}$, $\frac1{x^2}=x^{-2}$), and split fractions with a single-term denominator.</li>
+<li><b>Find the outermost operation</b> and apply its rule: sum (term by term), product $(uv)'=u'v+uv'$, quotient $\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}$, composition $(f\circ g)'=f'(g)\cdot g'$.</li>
+<li>Repeat inward. Every chain-rule layer contributes one factor.</li>
+<li><b>Variable in an exponent</b> ($x^x$, $(\sin x)^x$): take logs, $\ln y=x\ln x$, then differentiate, $\frac{y'}{y}=\dots$</li></ol></div>
+<div class="b how"><b class="t">Method · max and min on $[a,b]$</b><ol>
+<li>Find the critical points: $f'(x)=0$, or $f'$ undefined.</li>
+<li>Evaluate $f$ at the critical points inside $(a,b)$ and at both endpoints.</li>
+<li>The largest value is the max and the smallest is the min. To classify a single critical point, use the sign change of $f'$, or $f''\gt0$ (min) and $f''\lt0$ (max). $f''=0$ is inconclusive.</li></ol></div>
+<div class="b how"><b class="t">Method · L'Hôpital's rule</b>Check that the form really is $\frac00$ or $\frac\infty\infty$. Then $\lim\frac fg=\lim\frac{f'}{g'}$, if the right-hand side exists. Differentiate top and bottom <i>separately</i>. Rewrite $0\cdot\infty$ as a quotient ($x\ln x=\frac{\ln x}{1/x}$). For $1^\infty$, $0^0$ and $\infty^0$, take logs first.</div>
+<div class="b how"><b class="t">Method · Taylor approximation with an error bound</b><ol>
+<li>Pick a centre $a$ near $x$ where $f$ and its derivatives are easy to compute.</li>
+<li>$P_n(x)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}(x-a)^k$.</li>
+<li>Error $|f(x)-P_n(x)|=\left|\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}\right|$ for some $c$ between $a$ and $x$. Bound $|f^{(n+1)}|$ by its largest value on that interval.</li></ol></div>
+<div class="b how"><b class="t">Method · using the mean value theorem</b><ul>
+<li><b>Inequalities</b> like $|\sin a-\sin b|\le|a-b|$: apply the MVT to get $f(a)-f(b)=f'(c)(a-b)$, then bound $|f'(c)|$.</li>
+<li><b>At most one root:</b> if there were two roots, Rolle's theorem would give $f'(c)=0$. Show $f'\ne0$.</li></ul></div>
+
+<h3 id="diff-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.1</span>Differentiate $f(x)=\frac1x$ from first principles.</p>
+<ol class="wp-steps">
+<li>$\dfrac{f(x+h)-f(x)}h=\dfrac{\frac1{x+h}-\frac1x}h$.</li>
+<li>Combine the fractions in the numerator: $\dfrac{x-(x+h)}{x(x+h)\,h}=\dfrac{-h}{x(x+h)h}=\dfrac{-1}{x(x+h)}$.</li>
+<li>Let $h\to0$: $-\dfrac1{x^2}$.</li></ol>
+<p class="wp-ans">$f'(x)=-\frac1{x^2}$, which agrees with the power rule for $x^{-1}$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.2</span>Differentiate (a) $\sin(x^3+1)$ &nbsp; (b) $e^{-x^2/2}$ &nbsp; (c) $\frac{x^2+1}{x-1}$ &nbsp; (d) $x^x$.</p>
+<ol class="wp-steps">
+<li>(a) Chain rule: outer $\sin$, inner $x^3+1$. Result: $\cos(x^3+1)\cdot3x^2$.</li>
+<li>(b) Outer $e^u$, inner $-\frac{x^2}2$ with derivative $-x$. Result: $-x\,e^{-x^2/2}$.</li>
+<li>(c) Quotient rule: $\frac{2x(x-1)-(x^2+1)\cdot1}{(x-1)^2}=\frac{x^2-2x-1}{(x-1)^2}$.</li>
+<li>(d) Logs: $\ln y=x\ln x$, so $\frac{y'}y=\ln x+1$ and $y'=x^x(\ln x+1)$.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.3</span>Find the tangent line to $y=\sqrt x$ at $x=4$, and use it to estimate $\sqrt{4.2}$.</p>
+<ol class="wp-steps">
+<li>$f(4)=2$ and $f'(x)=\frac1{2\sqrt x}$, so $f'(4)=\frac14$.</li>
+<li>Tangent: $y=2+\frac14(x-4)$.</li>
+<li>At $x=4.2$: $2+\frac{0.2}4=2.05$. The true value is $2.04939\ldots$</li></ol>
+<p class="wp-ans">$y=2+\frac14(x-4)$, giving $\sqrt{4.2}\approx2.05$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.4</span>Find the maximum and minimum of $f(x)=x^3-3x$ on $[-2,3]$.</p>
+<ol class="wp-steps">
+<li>$f'(x)=3x^2-3=0$ gives $x=\pm1$. Both are in the interval.</li>
+<li>Evaluate: $f(-2)=-2$, $f(-1)=2$, $f(1)=-2$, $f(3)=18$.</li>
+<li>Compare. The local max at $x=-1$ is <i>not</i> the global max, because the endpoint wins.</li></ol>
+<p class="wp-ans">Max $18$ at $x=3$; min $-2$ at $x=-2$ and $x=1$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.5</span>Find (a) $\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}$ &nbsp; (b) $\displaystyle\lim_{x\to0^+}x\ln x$ &nbsp; (c) $\displaystyle\lim_{x\to\infty}\left(1+\frac2x\right)^x$.</p>
+<ol class="wp-steps">
+<li>(a) $\frac00$. L'Hôpital gives $\frac{\sin x}{2x}\to\frac12$. (Taylor: $1-\cos x=\frac{x^2}2-\dots$ gives the same.)</li>
+<li>(b) $0\cdot(-\infty)$. Rewrite as $\frac{\ln x}{1/x}$, which is $\frac{-\infty}{\infty}$. L'Hôpital: $\frac{1/x}{-1/x^2}=-x\to0$.</li>
+<li>(c) $1^\infty$. Take logs: $\ln y=x\ln(1+\frac2x)=\frac{\ln(1+2/x)}{1/x}$. With $t=\frac1x\to0$ this is $\frac{\ln(1+2t)}t\to2$. So $y\to e^2$.</li></ol>
+<p class="wp-ans">$\frac12$, $0$, $e^2$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.6</span>Show that $x^5+x-1=0$ has exactly one real root.</p>
+<ol class="wp-steps">
+<li><b>Existence:</b> $f(0)=-1$, $f(1)=1$, and $f$ is continuous, so there is a root in $(0,1)$ by the IVT.</li>
+<li><b>Uniqueness:</b> suppose there were two roots $r\lt s$. Rolle's theorem gives $c\in(r,s)$ with $f'(c)=0$.</li>
+<li>But $f'(x)=5x^4+1\ge1\gt0$ for all $x$, a contradiction.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.7</span>Estimate $\sqrt{1.1}$ with a degree-2 Taylor polynomial about $1$, and bound the error.</p>
+<ol class="wp-steps">
+<li>$f=x^{1/2}$, $f'=\frac12x^{-1/2}$, $f''=-\frac14x^{-3/2}$. At $1$: $f=1$, $f'=\frac12$, $f''=-\frac14$.</li>
+<li>$P_2(x)=1+\frac12(x-1)-\frac18(x-1)^2$. At $x=1.1$: $1+0.05-0.00125=1.04875$.</li>
+<li>Error term: $f'''=\frac38x^{-5/2}$, which is at most $\frac38$ on $[1,1.1]$. So $|R_2|\le\frac{3/8}{3!}(0.1)^3=0.0000625$.</li></ol>
+<p class="wp-ans">$\sqrt{1.1}\approx1.04875$, with error at most $6.25\times10^{-5}$. The true value is $1.0488088\ldots$, so the actual error is $5.9\times10^{-5}$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 9.8</span>Show that $|\sin a-\sin b|\le|a-b|$ for all real $a,b$.</p>
+<ol class="wp-steps">
+<li>If $a=b$ there is nothing to prove. Otherwise apply the MVT to $\sin$ on the interval between them: $\sin a-\sin b=\cos c\,(a-b)$ for some $c$.</li>
+<li>$|\cos c|\le1$, so $|\sin a-\sin b|\le|a-b|$. ∎</li></ol></div>
+
+<h3 id="diff-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>If $f'(a)=0$, is $a$ a max or a min?</summary><div><p>Not necessarily. $x^3$ has $f'(0)=0$, but 0 is neither: it is a stationary inflection point. Check the sign of $f'$ on each side, or the sign of $f''$.</p></div></details>
+<details class="faq"><summary>Is $f$ differentiable at a corner or join?</summary><div><p>Compute the left and right derivatives, $\lim_{h\to0^\pm}\frac{f(a+h)-f(a)}h$. They must be equal, and $f$ must be continuous at $a$. For $|x|$ at 0 they are $-1$ and $+1$, so it is not differentiable.</p></div></details>
+<details class="faq"><summary>When should I use Taylor instead of L'Hôpital?</summary><div><p>When you would need to apply L'Hôpital several times, or the expression is a combination of standard functions. $\lim_{x\to0}\frac{\sin x-x}{x^3}$: Taylor gives $\frac{-x^3/6+\dots}{x^3}\to-\frac16$ in one line.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Forgetting the inner derivative in the chain rule.</li>
+<li>Applying L'Hôpital to $\left(\frac fg\right)'$ with the quotient rule. The rule uses $\frac{f'}{g'}$.</li>
+<li>Using L'Hôpital when the form is not indeterminate: $\lim_{x\to0}\frac{x+1}{x+2}=\frac12$, but "L'Hôpital" would give 1.</li>
+<li>Forgetting the endpoints when finding a max or min on a closed interval.</li></ul></div>
 </section>
 <section class="ch" id="ch-power-series" data-t="Power series">
 <header>
@@ -967,6 +1646,74 @@ $$y=\sum_{i=0}^\infty\frac{(kx)^i}{i!}=e^{kx}.$$
 <p class="note">Without the boundary condition, $a_0$ is free: one <b>degree of freedom</b>, and each choice gives a different solution. Once $a_0$ is fixed, every other coefficient is forced.</p>
 </figure>
 <p>These are <b>ordinary</b> differential equations (ODEs). <b>Partial</b> differential equations (PDEs) involve partial derivatives of functions of several variables; this method does not really work for them, and some PDEs (for example in general relativity) have very few known explicit solutions.</p>
+<h3 id="ps-methods">Methods: working with power series <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · radius and interval of convergence of $\sum a_n(x-c)^n$</b><ol>
+<li><b>Ratio:</b> $L=\lim\left|\frac{a_{n+1}}{a_n}\right|$ and $R=\frac1L$. Or root: $L=\lim|a_n|^{1/n}$. ($L=0$ gives $R=\infty$; $L=\infty$ gives $R=0$.)</li>
+<li>It converges absolutely for $|x-c|\lt R$ and diverges for $|x-c|\gt R$.</li>
+<li><b>Endpoints</b> $x=c\pm R$: substitute each one and test the resulting number series separately (p-series, alternating test). Each endpoint can go either way.</li></ol></div>
+<div class="b how"><b class="t">Method · finding a series without computing derivatives</b><ul>
+<li><b>Substitute</b> into a known series: $e^{-x^2}$ from $e^u$ with $u=-x^2$; $\frac1{1+x^2}$ from $\frac1{1-u}$ with $u=-x^2$. Adjust the radius: $|u|\lt1$.</li>
+<li><b>Multiply</b> series, collecting powers up to the order you need.</li>
+<li><b>Differentiate or integrate</b> term by term: $\ln(1+x)=\int\frac1{1+x}$ and $\arctan x=\int\frac1{1+x^2}$. The radius stays the same.</li>
+<li><b>Shift the centre</b> for a Taylor series about $c$: write the function in terms of $t=x-c$.</li></ul></div>
+<div class="b how"><b class="t">Method · solving an ODE with a series</b><ol>
+<li>Write $y=\sum a_nx^n$, $y'=\sum na_nx^{n-1}$, $y''=\sum n(n-1)a_nx^{n-2}$.</li>
+<li>Shift the indices so every sum shows $x^n$, substitute into the equation, and set each coefficient to 0. That gives a recurrence.</li>
+<li>Use the initial conditions for $a_0=y(0)$ and $a_1=y'(0)$, compute the first few terms, and recognise the pattern.</li></ol></div>
+
+<h3 id="ps-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.1</span>Find the interval of convergence of $\displaystyle\sum_{n\ge1}\frac{x^n}{n\,3^n}$.</p>
+<ol class="wp-steps">
+<li>$a_n=\frac1{n3^n}$. Ratio: $\frac{a_{n+1}}{a_n}=\frac{n}{n+1}\cdot\frac13\to\frac13$, so $R=3$.</li>
+<li>Endpoint $x=3$: $\sum\frac{3^n}{n3^n}=\sum\frac1n$ diverges (harmonic).</li>
+<li>Endpoint $x=-3$: $\sum\frac{(-1)^n}{n}$ converges (alternating test).</li></ol>
+<p class="wp-ans">$R=3$, interval $[-3,3)$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.2</span>Find $R$ for (a) $\sum n!\,x^n$ &nbsp; (b) $\sum\frac{x^n}{n!}$ &nbsp; (c) $\sum\frac{(x-2)^n}{n^2}$, with the interval for (c).</p>
+<ol class="wp-steps">
+<li>(a) $\frac{(n+1)!}{n!}=n+1\to\infty$, so $R=0$. It converges only at $x=0$.</li>
+<li>(b) $\frac{n!}{(n+1)!}=\frac1{n+1}\to0$, so $R=\infty$ (this is $e^x$).</li>
+<li>(c) $\frac{n^2}{(n+1)^2}\to1$, so $R=1$ about centre $2$. At $x=1$ and $x=3$ the series is $\sum\frac{(\pm1)^n}{n^2}$, which converges absolutely at both.</li></ol>
+<p class="wp-ans">(a) $R=0$ &nbsp; (b) $R=\infty$ &nbsp; (c) $R=1$, interval $[1,3]$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.3</span>Find the Maclaurin series of $e^{-x^2}$ and of $\arctan x$.</p>
+<ol class="wp-steps">
+<li>$e^u=\sum\frac{u^n}{n!}$ with $u=-x^2$: $e^{-x^2}=\sum_{n\ge0}\frac{(-1)^nx^{2n}}{n!}=1-x^2+\frac{x^4}2-\frac{x^6}6+\cdots$, for all $x$.</li>
+<li>$\frac1{1+x^2}=\frac1{1-(-x^2)}=\sum(-1)^nx^{2n}$, for $|x|\lt1$.</li>
+<li>Integrate term by term from 0, using $\arctan0=0$: $\arctan x=\sum_{n\ge0}\frac{(-1)^nx^{2n+1}}{2n+1}=x-\frac{x^3}3+\frac{x^5}5-\cdots$</li></ol>
+<p class="wp-ans">At $x=1$ the series gives $\frac\pi4=1-\frac13+\frac15-\cdots$ (Leibniz).</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.4</span>Use series to find $\displaystyle\lim_{x\to0}\frac{\sin x-x}{x^3}$, and expand $e^x\sin x$ up to $x^3$.</p>
+<ol class="wp-steps">
+<li>$\sin x-x=-\frac{x^3}{6}+\frac{x^5}{120}-\cdots$. Divide by $x^3$: $-\frac16+\frac{x^2}{120}-\cdots\to-\frac16$.</li>
+<li>For the product, keep only terms up to $x^3$: $(1+x+\frac{x^2}2+\frac{x^3}6)(x-\frac{x^3}6)$.</li>
+<li>Collect by power. $x$: $1$. $x^2$: $1$. $x^3$: $\frac12-\frac16=\frac13$.</li></ol>
+<p class="wp-ans">$-\frac16$; $\ e^x\sin x=x+x^2+\frac{x^3}3+\cdots$</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.5</span>Find $\displaystyle\sum_{n=1}^\infty\frac{n}{2^n}$.</p>
+<ol class="wp-steps">
+<li>Start from $\sum_{n\ge0}x^n=\frac1{1-x}$ for $|x|\lt1$.</li>
+<li>Differentiate: $\sum_{n\ge1}nx^{n-1}=\frac1{(1-x)^2}$. Multiply by $x$: $\sum nx^n=\frac{x}{(1-x)^2}$.</li>
+<li>At $x=\frac12$: $\frac{1/2}{1/4}=2$.</li></ol>
+<p class="wp-ans">$2$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 10.6</span>Solve $y''+y=0$ with $y(0)=0$, $y'(0)=1$ using a power series.</p>
+<ol class="wp-steps">
+<li>$y=\sum a_nx^n$, so $y''=\sum_{n\ge0}(n+2)(n+1)a_{n+2}x^n$ after shifting the index.</li>
+<li>$y''+y=0$ means $(n+2)(n+1)a_{n+2}+a_n=0$, i.e. $a_{n+2}=-\frac{a_n}{(n+2)(n+1)}$.</li>
+<li>$a_0=y(0)=0$, so all even coefficients are 0. $a_1=1$, $a_3=-\frac1{3\cdot2}$, $a_5=\frac1{5!}$, $a_7=-\frac1{7!}$, …</li>
+<li>$y=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots$, which is the sine series.</li></ol>
+<p class="wp-ans">$y=\sin x$.</p></div>
+
+<h3 id="ps-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Does differentiating change the radius? The endpoints?</summary><div><p>The radius stays the same. The endpoint behaviour can change: $\sum\frac{x^n}{n^2}$ converges at $x=\pm1$, but its derivative $\sum\frac{x^{n-1}}{n}$ diverges at $x=1$.</p></div></details>
+<details class="faq"><summary>Does a function always equal its Taylor series?</summary><div><p>No. $f(x)=e^{-1/x^2}$ (with $f(0)=0$) has every derivative equal to 0 at 0, so its Maclaurin series is identically 0, but $f$ is not. For the standard functions in the table, the series does equal the function on the stated interval.</p></div></details>
+<details class="faq"><summary>What is the difference between Taylor and Maclaurin?</summary><div><p>A Maclaurin series is a Taylor series centred at $0$. A Taylor series about $c$ uses powers of $(x-c)$.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Forgetting to test the endpoints.</li>
+<li>Inverting the ratio: $R=1/L$, not $L$.</li>
+<li>Substituting without rescaling the radius: $\frac1{1-2x}=\sum(2x)^n$ needs $|x|\lt\frac12$.</li>
+<li>Losing track of the starting index after differentiating ($n=0$ becomes $n=1$).</li></ul></div>
 </section>
 <section class="ch" id="ch-multivariate" data-t="Multivariate calculus">
 <header>
@@ -1055,6 +1802,71 @@ $$at^2+2bt+c .$$
 <div class="b thm"><b class="t">Propositions 45, 46</b>At a critical point of $f:\mathbb R^n\to\mathbb R$:
 <ol type="i"><li>all eigenvalues of $H$ positive: <b>minimum</b>;</li><li>all eigenvalues negative: <b>maximum</b>;</li><li>both positive and negative eigenvalues, none zero: <b>saddle</b>.</li></ol></div>
 <div class="b ex"><b class="t">Example 52</b>$f=x_1^3-12x_1+x_2^3-3x_2$. $\ \nabla f=(3x_1^2-12,\ 3x_2^2-3)=0$ at $x_1=\pm2$, $x_2=\pm1$. $\ H=\begin{pmatrix}6x_1&0\\0&6x_2\end{pmatrix}$. So $(2,1)$ is a minimum (eigenvalues $12,6$), $(-2,-1)$ a maximum ($-12,-6$), and $(-2,1)$, $(2,-1)$ are saddles. Choose this function in the first lab of the chapter and jump between its four critical points.</div>
+<h3 id="mv-methods">Methods: functions of several variables <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · partial derivatives and gradient</b><ol>
+<li>For $f_x$: treat $y$ (and every other variable) as a constant number and differentiate in $x$ as usual.</li>
+<li>$\nabla f=(f_x,f_y)$. It points in the direction of steepest increase, and its length is that steepest rate.</li>
+<li><b>Directional derivative</b> in a direction $\mathbf v$: normalise first, $\mathbf u=\mathbf v/|\mathbf v|$, then $D_{\mathbf u}f=\nabla f\cdot\mathbf u$.</li>
+<li><b>Tangent plane</b> at $(a,b)$: $z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)$.</li></ol></div>
+<div class="b how"><b class="t">Method · chain rule with a tree diagram</b>Draw $z$ at the top, the intermediate variables in the middle, and the final variables at the bottom. $\frac{\partial z}{\partial s}$ is the sum, over every path from $z$ down to $s$, of the product of the partial derivatives along that path.</div>
+<div class="b how"><b class="t">Method · find and classify critical points</b><ol>
+<li>Solve $f_x=0$ and $f_y=0$ <i>simultaneously</i>. Factor rather than divide, so you don't lose solutions.</li>
+<li>At each point compute $f_{xx}$, $f_{yy}$, $f_{xy}$ and $D=f_{xx}f_{yy}-f_{xy}^2$ (the determinant of the Hessian).</li>
+<li>$D\gt0,\ f_{xx}\gt0$: local min. &nbsp; $D\gt0,\ f_{xx}\lt0$: local max. &nbsp; $D\lt0$: saddle. &nbsp; $D=0$: the test fails, so look at $f$ directly along lines through the point.</li></ol></div>
+
+<h3 id="mv-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.1</span>For $f(x,y)=x^2y+3xy^2-y$, find all first and second partial derivatives.</p>
+<ol class="wp-steps">
+<li>$f_x$ (with $y$ constant): $2xy+3y^2$.</li>
+<li>$f_y$ (with $x$ constant): $x^2+6xy-1$.</li>
+<li>$f_{xx}=2y$, $f_{yy}=6x$, $f_{xy}=\frac{\partial}{\partial y}(2xy+3y^2)=2x+6y$, $f_{yx}=\frac{\partial}{\partial x}(x^2+6xy-1)=2x+6y$.</li></ol>
+<p class="wp-ans">$f_{xy}=f_{yx}=2x+6y$, as Clairaut's theorem says for nice functions. This is a useful check.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.2</span>For $f=x^2+y^2$ at $(1,2)$, find the rate of change in the direction $(3,4)$ and the maximum rate of change.</p>
+<ol class="wp-steps">
+<li>$\nabla f=(2x,2y)=(2,4)$ at the point.</li>
+<li>Normalise: $|(3,4)|=5$, so $\mathbf u=(\frac35,\frac45)$.</li>
+<li>$D_{\mathbf u}f=(2,4)\cdot(\frac35,\frac45)=\frac{6+16}5=\frac{22}5$.</li>
+<li>The maximum rate is $|\nabla f|=\sqrt{4+16}=2\sqrt5\approx4.47$, in the direction of $(2,4)$.</li></ol>
+<p class="wp-ans">$\frac{22}5=4.4$; max $2\sqrt5$. As a check, $4.4\le4.47$, as it must be.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.3</span>Find the tangent plane to $z=x^2+xy$ at $(1,2)$, and use it to estimate $f(1.1,1.9)$.</p>
+<ol class="wp-steps">
+<li>$f(1,2)=1+2=3$. $f_x=2x+y=4$ and $f_y=x=1$ at the point.</li>
+<li>Plane: $z=3+4(x-1)+(y-2)$.</li>
+<li>At $(1.1,1.9)$: $3+0.4-0.1=3.3$. The true value is $1.21+2.09=3.30$.</li></ol>
+<p class="wp-ans">$z=3+4(x-1)+(y-2)$; estimate $3.3$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.4</span>Let $z=x^2y$ with $x=s+t$ and $y=st$. Find $\frac{\partial z}{\partial s}$.</p>
+<ol class="wp-steps">
+<li><b>Tree:</b> $z\to x\to s$ and $z\to y\to s$.</li>
+<li>$\frac{\partial z}{\partial s}=\frac{\partial z}{\partial x}\frac{\partial x}{\partial s}+\frac{\partial z}{\partial y}\frac{\partial y}{\partial s}=2xy\cdot1+x^2\cdot t$.</li>
+<li>Substitute back: $2(s+t)st+(s+t)^2t$.</li></ol>
+<p class="wp-ans">$2st(s+t)+t(s+t)^2=t(s+t)(3s+t)$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.5</span>Find and classify the critical points of $f(x,y)=x^3-3x+y^2$.</p>
+<ol class="wp-steps">
+<li>$f_x=3x^2-3=0$ gives $x=\pm1$. $f_y=2y=0$ gives $y=0$. Critical points: $(1,0)$ and $(-1,0)$.</li>
+<li>$f_{xx}=6x$, $f_{yy}=2$, $f_{xy}=0$, so $D=12x$.</li>
+<li>$(1,0)$: $D=12\gt0$ and $f_{xx}=6\gt0$, a <b>local minimum</b>, with $f=-2$.</li>
+<li>$(-1,0)$: $D=-12\lt0$, a <b>saddle point</b>.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 11.6</span>Classify the critical point of $f=x^2+xy+y^2-3x$, and of $g=x^4+y^4$ at the origin.</p>
+<ol class="wp-steps">
+<li>$f_x=2x+y-3=0$ and $f_y=x+2y=0$. From the second, $x=-2y$; substituting, $-3y=3$, so $y=-1$, $x=2$.</li>
+<li>$f_{xx}=2$, $f_{yy}=2$, $f_{xy}=1$, so $D=4-1=3\gt0$ with $f_{xx}\gt0$: a minimum, with value $f(2,-1)=4-2+1-6=-3$.</li>
+<li>For $g$: all second partials vanish at $0$, so $D=0$ and the test fails.</li>
+<li>Look directly: $g\ge0=g(0,0)$ everywhere, so the origin is a (global) minimum.</li></ol>
+<p class="wp-ans">$f$: minimum $-3$ at $(2,-1)$. $g$: minimum at the origin (the test is inconclusive; we used direct inspection).</p></div>
+
+<h3 id="mv-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>$D=0$. What now?</summary><div><p>Restrict $f$ to lines through the point, $y=mx$, and to axes or curves. If you find directions where $f$ goes up and others where it goes down, it is a saddle ($x^3+y^2$). If $f\ge f(p)$ nearby, it is a min ($x^4+y^4$).</p></div></details>
+<details class="faq"><summary>Why does the gradient point uphill?</summary><div><p>$D_{\mathbf u}f=\nabla f\cdot\mathbf u=|\nabla f|\cos\theta$, which is largest when $\theta=0$, i.e. $\mathbf u$ is along $\nabla f$. It is zero along level curves ($\theta=90°$), so the gradient is perpendicular to the contour lines.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Using a non-unit direction vector in $D_{\mathbf u}f$.</li>
+<li>Dividing an equation like $xy=x$ by $x$ and losing the solution $x=0$.</li>
+<li>Using the sign of $f_{xx}$ when $D\lt0$. It is a saddle whatever $f_{xx}$ is.</li>
+<li>Missing a path in the chain-rule tree.</li></ul></div>
 </section>
 <section class="ch" id="ch-numerical" data-t="Numerical methods">
 <header>
@@ -1179,6 +1991,65 @@ def gradient_descent(f_dash, eta, x0, epsilon, max_iter=None):
         iter_count += 1</code></pre>
 <p>Secant on $x^2-2$ from $1.5$ and $2$: <span class="nums">1.5, 2, 1.42857, 1.41667, 1.4142259, 1.41421357, 1.414213562373</span>. Slightly slower than Newton, with no derivative needed.</p>
 <p><b>History.</b> The name comes from Newton's description of a special case in <i>De analysi</i> (written 1669, published 1711) and <i>Method of Fluxions</i> (written 1671, published 1736).</p>
+<h3 id="num-methods">Methods: numerical recipes <span class="ad c4">Solve</span></h3>
+<div class="tw"><table>
+<tr><th>Method</th><th>Update</th><th>Needs</th><th>Speed</th><th>Use when</th></tr>
+<tr><td>Bisection</td><td>halve the bracket $[a,b]$ that has a sign change</td><td>a sign change</td><td>linear: 1 bit per step</td><td>you need a guarantee</td></tr>
+<tr><td>Fixed point</td><td>$x_{n+1}=g(x_n)$</td><td>$|g'(x^*)|\lt1$</td><td>linear, rate $|g'(x^*)|$</td><td>the equation is naturally $x=g(x)$</td></tr>
+<tr><td>Newton</td><td>$x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}$</td><td>$f'$, a good start</td><td>quadratic: digits double</td><td>$f'$ is easy and you are close</td></tr>
+<tr><td>Secant</td><td>Newton with $f'\approx\frac{f(x_n)-f(x_{n-1})}{x_n-x_{n-1}}$</td><td>two starting points</td><td>order $\approx1.618$</td><td>$f'$ is unavailable</td></tr>
+<tr><td>Gradient descent</td><td>$\mathbf x\leftarrow\mathbf x-\eta\nabla f(\mathbf x)$</td><td>$\nabla f$, step size $\eta$</td><td>linear</td><td>many variables (machine learning)</td></tr>
+</table></div>
+<div class="b how"><b class="t">Method · running Newton by hand</b><ol>
+<li>Write $f$ so the answer is a root ($\sqrt a$: $f=x^2-a$). Compute $f'$.</li>
+<li>Simplify the update formula algebraically first: for $x^2-a$ it is $x_{n+1}=\frac12\bigl(x_n+\frac a{x_n}\bigr)$.</li>
+<li>Make a table of $n$, $x_n$, $f(x_n)$. Stop when $|x_{n+1}-x_n|$ is below the tolerance.</li>
+<li>Choose $x_0$ from a sketch or a sign change, and avoid points where $f'\approx0$.</li></ol></div>
+<div class="b how"><b class="t">Method · will a fixed-point iteration converge?</b>Near the fixed point $x^*$, the error is multiplied by about $g'(x^*)$ each step. If $|g'(x^*)|\lt1$ it converges (faster for smaller values); if $|g'(x^*)|\gt1$ it moves away. The same equation can be rearranged into several $g$'s, and you should pick one with small $|g'|$.</div>
+
+<h3 id="num-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 12.1</span>Use Newton's method to compute $\sqrt2$ from $x_0=1$.</p>
+<ol class="wp-steps">
+<li>$f=x^2-2$, $f'=2x$, so $x_{n+1}=\frac12(x_n+\frac2{x_n})$.</li>
+<li>$x_1=\frac12(1+2)=1.5$.</li>
+<li>$x_2=\frac12(1.5+1.3333)=1.416667$.</li>
+<li>$x_3=\frac12(1.416667+1.411765)=1.414216$.</li></ol>
+<p class="wp-ans">$1.414216$. The true value is $1.4142136$. The errors are $0.086$, $0.0025$, $0.0000021$: the number of correct digits roughly doubles each step.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 12.2</span>Two steps of Newton for $x^3-2x-5=0$ from $x_0=2$.</p>
+<ol class="wp-steps">
+<li>$f'=3x^2-2$. At $x_0=2$: $f=8-4-5=-1$, $f'=10$, so $x_1=2+0.1=2.1$.</li>
+<li>At $2.1$: $f=9.261-4.2-5=0.061$, $f'=3(4.41)-2=11.23$, so $x_2=2.1-\frac{0.061}{11.23}=2.094568$.</li></ol>
+<p class="wp-ans">$x_2\approx2.094568$ (the root is $2.0945515$).</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 12.3</span>The equation $x^2-x-1=0$ has root $\varphi\approx1.618$. Which iteration converges: $x\leftarrow1+\frac1x$ or $x\leftarrow x^2-1$?</p>
+<ol class="wp-steps">
+<li>Both rearrange the same equation, so $\varphi$ is a fixed point of each.</li>
+<li>$g_1(x)=1+\frac1x$ has $g_1'(x)=-\frac1{x^2}$, and $|g_1'(\varphi)|=\frac1{\varphi^2}\approx0.382\lt1$. It converges.</li>
+<li>$g_2(x)=x^2-1$ has $g_2'(\varphi)=2\varphi\approx3.24\gt1$. Small errors grow, so it moves away from $\varphi$.</li></ol>
+<p class="wp-ans">Use $x\leftarrow1+\frac1x$. Starting from 1 it gives $2,1.5,1.667,1.6,1.625,\dots\to\varphi$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 12.4</span>How many bisection steps on $[0,1]$ guarantee a root of $x^3+x-1$ to within $0.005$?</p>
+<ol class="wp-steps">
+<li>After $n$ steps the bracket has length $\frac{1}{2^n}$. Taking its midpoint, the error is at most $\frac1{2^{n+1}}$.</li>
+<li>Need $\frac1{2^{n+1}}\le0.005$, i.e. $2^{n+1}\ge200$, i.e. $n+1\ge8$.</li></ol>
+<p class="wp-ans">$7$ steps (bracket length $\frac1{128}$, midpoint error at most $0.0039$). Bisection needs about 3.3 steps per decimal digit, whatever the function.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 12.5</span>Run gradient descent on $f(x,y)=x^2+3y^2$ from $(1,1)$ with $\eta=0.1$. For which $\eta$ does it converge?</p>
+<ol class="wp-steps">
+<li>$\nabla f=(2x,6y)$. Update: $x\leftarrow x-0.2x=0.8x$, $y\leftarrow y-0.6y=0.4y$.</li>
+<li>Iterates: $(1,1)\to(0.8,0.4)\to(0.64,0.16)\to(0.512,0.064)\to\cdots\to(0,0)$. The $y$ coordinate (steeper direction) converges faster.</li>
+<li>In general $x\leftarrow(1-2\eta)x$ and $y\leftarrow(1-6\eta)y$. Both factors need $|\cdot|\lt1$: $0\lt\eta\lt1$ and $0\lt\eta\lt\frac13$.</li></ol>
+<p class="wp-ans">Converges iff $0\lt\eta\lt\frac13$. The steepest direction limits the step size: $\eta\lt\frac{2}{\lambda_{\max}}$, where $\lambda_{\max}=6$ is the largest eigenvalue of the Hessian.</p></div>
+
+<h3 id="num-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>When does Newton's method fail?</summary><div><p>When $f'(x_n)\approx0$ (the step shoots off), when it starts far from the root, or when it falls into a cycle. For $f=x^3-2x+2$ from $x_0=0$: $x_1=1$, $x_2=0$, $x_3=1$, … and it never converges. Fixes: a better start (from a sketch or a few bisection steps), or damping the step.</p></div></details>
+<details class="faq"><summary>When should I stop iterating?</summary><div><p>When $|x_{n+1}-x_n|$ is below your tolerance <i>and</i> $|f(x_n)|$ is small, or when you hit a maximum number of steps. For bisection, you can stop when the bracket is small enough.</p></div></details>
+<details class="faq"><summary>What does "quadratic convergence" mean in practice?</summary><div><p>The error satisfies $e_{n+1}\approx Ce_n^2$. Once $e_n\approx10^{-3}$, the next error is around $10^{-6}$, then $10^{-12}$. Linear convergence multiplies the error by a fixed factor each step instead.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>A calculator in degree mode when the function uses trig. Always use radians.</li>
+<li>A learning rate that is too big: the iterates oscillate and grow.</li>
+<li>Quoting more digits than the method has actually established.</li></ul></div>
 </section>
 <section class="ch" id="ch-metric" data-t="Metric spaces">
 <header>
@@ -1263,6 +2134,53 @@ $d$ is the <b>distance function</b> or <b>metric</b>, and $X$ the underlying set
 <h3>Topology and levels of abstraction</h3>
 <p>Butler Lampson's "fundamental theorem of software engineering" says all problems in computer science can be solved by another level of indirection. Mathematics works the same way. Axiomatising distance gave metric spaces. One level up, a <b>topological space</b> keeps only a notion of closeness, with no numbers attached. Every metric space is a topological space, but not conversely. Topological spaces are outside this course.</p>
 <p><b>History.</b> Maurice Fréchet introduced metric spaces in his 1906 doctoral thesis, to study limits and continuity in an abstract setting; the name is due to Felix Hausdorff. Polish mathematicians (Sierpiński, Kuratowski) developed the theory in the 1920s.</p>
+<h3 id="met-methods">Methods: checking metrics and computing distances <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · is $d$ a metric?</b><ol>
+<li><b>Positivity:</b> $d(x,y)\ge0$, and $d(x,y)=0\iff x=y$. The "only if" direction is the one that fails most often: is there $x\ne y$ with distance 0?</li>
+<li><b>Symmetry:</b> $d(x,y)=d(y,x)$. Usually immediate.</li>
+<li><b>Triangle inequality:</b> $d(x,z)\le d(x,y)+d(y,z)$. To prove it, reduce to the triangle inequality for $|\cdot|$ on $\mathbb R$. To disprove it, try three equally spaced points such as $0,1,2$.</li></ol></div>
+<div class="b how"><b class="t">Method · the three standard metrics on $\mathbb R^n$</b>For $\mathbf x-\mathbf y=(\Delta_1,\dots,\Delta_n)$: $d_1=\sum|\Delta_i|$ (taxicab), $d_2=\sqrt{\sum\Delta_i^2}$ (Euclidean), $d_\infty=\max|\Delta_i|$. They always satisfy $d_\infty\le d_2\le d_1\le n\,d_\infty$, so a sequence converges in one of them iff it converges in all.</div>
+
+<h3 id="met-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 13.1</span>Find $d_1$, $d_2$ and $d_\infty$ between $(1,2)$ and $(4,-2)$.</p>
+<ol class="wp-steps">
+<li>Coordinate differences: $|1-4|=3$, $|2-(-2)|=4$.</li>
+<li>$d_1=3+4=7$; $d_2=\sqrt{9+16}=5$; $d_\infty=\max(3,4)=4$.</li></ol>
+<p class="wp-ans">$7,\ 5,\ 4$. Check the chain: $4\le5\le7\le2\cdot4$. ✓</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 13.2</span>Is $d(x,y)=(x-y)^2$ a metric on $\mathbb R$?</p>
+<ol class="wp-steps">
+<li>Positivity and symmetry hold: a square is $\ge0$, equals $0$ iff $x=y$, and $(x-y)^2=(y-x)^2$.</li>
+<li>Test the triangle inequality with $x=0$, $y=1$, $z=2$: $d(0,2)=4$, but $d(0,1)+d(1,2)=1+1=2$.</li>
+<li>$4\gt2$, so the triangle inequality fails.</li></ol>
+<p class="wp-ans">No. Squaring makes long distances "too long". By contrast $\sqrt{|x-y|}$ <i>is</i> a metric.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 13.3</span>Show that $d(x,y)=|x^3-y^3|$ is a metric on $\mathbb R$, but $d(x,y)=|x^2-y^2|$ is not.</p>
+<ol class="wp-steps">
+<li>For $|x^3-y^3|$: it is $\ge0$ and symmetric. If it is $0$ then $x^3=y^3$, and since cubing is injective on $\mathbb R$, $x=y$.</li>
+<li>Triangle: $|x^3-z^3|\le|x^3-y^3|+|y^3-z^3|$ is the ordinary triangle inequality applied to the numbers $x^3,y^3,z^3$.</li>
+<li>For $|x^2-y^2|$: $d(1,-1)=0$ but $1\ne-1$. Positivity fails, because squaring is not injective.</li></ol>
+<p class="wp-ans">General rule: $d(x,y)=|f(x)-f(y)|$ is a metric iff $f$ is injective.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 13.4</span>Show that the discrete metric ($d(x,y)=0$ if $x=y$, else $1$) satisfies the triangle inequality.</p>
+<ol class="wp-steps">
+<li>If $x=z$, the left side is $0$, which is at most anything non-negative.</li>
+<li>If $x\ne z$, the left side is $1$. Then $y$ cannot equal both $x$ and $z$, so at least one of $d(x,y)$, $d(y,z)$ is $1$, and the right side is $\ge1$.</li></ol>
+<p class="wp-ans">It holds in both cases. In this metric a sequence converges iff it is eventually constant.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 13.5</span>Describe the unit ball $B((0,0),1)$ in $d_1$, $d_2$ and $d_\infty$.</p>
+<ol class="wp-steps">
+<li>$d_1$: $|x|+|y|\lt1$, a diamond with corners at $(\pm1,0)$ and $(0,\pm1)$.</li>
+<li>$d_2$: $x^2+y^2\lt1$, the usual disc.</li>
+<li>$d_\infty$: $\max(|x|,|y|)\lt1$, the square $(-1,1)^2$.</li></ol>
+<p class="wp-ans">Diamond ⊂ disc ⊂ square. This nesting is the inequality $d_\infty\le d_2\le d_1$ in picture form.</p></div>
+
+<h3 id="met-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Which axiom usually fails?</summary><div><p>The triangle inequality (for squared or otherwise distorted distances), or "$d=0\Rightarrow x=y$" (for distances built from a non-injective function, or a "distance" that ignores some coordinates, like $|x_1-y_1|$ on $\mathbb R^2$).</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Checking the triangle inequality on one example and calling it proved.</li>
+<li>Forgetting that "$d(x,y)=0$ only when $x=y$" is part of the definition.</li>
+<li>Drawing the $d_\infty$ ball as a diamond and the $d_1$ ball as a square. It is the other way round.</li></ul></div>
 </section>
 <section class="ch" id="ch-vectors" data-t="Vector derivatives">
 <header>
@@ -1363,6 +2281,52 @@ $$\frac{dz}{dx}=\frac{dz}{dy}\cdot\frac{dy}{dx}=(\cos y)(3)=3\cos3x .$$
 <p class="note">The forward pass fills in the nodes from left to right. The backward pass sends $\partial\ell/\partial(\cdot)$ from right to left, reusing each node's result for everything upstream of it. That reuse is what makes backpropagation cheap. The loss falls step by step as the output approaches the target.</p>
 </figure>
 <details class="exr"><summary>Exercise 1 — polar coordinates</summary><div><p>$g:(r,\theta)\mapsto(r\cos\theta,r\sin\theta)=(x,y)$, $f:(x,y)\mapsto x^2-y^2=c$. Chain rule: $\frac{\partial c}{\partial r}=2x\cos\theta-2y\sin\theta=2r(\cos^2\theta-\sin^2\theta)=2r\cos2\theta$. $\ \frac{\partial c}{\partial\theta}=2x(-r\sin\theta)-2y(r\cos\theta)=-4r^2\sin\theta\cos\theta=-2r^2\sin2\theta$. Check: $c=r^2\cos2\theta$.</p></div></details>
+<h3 id="vec-methods">Methods: vector calculus and regression <span class="ad c4">Solve</span></h3>
+<div class="b how"><b class="t">Method · gradients you should know by heart</b><ul>
+<li>$\nabla_{\mathbf x}(\mathbf a^T\mathbf x)=\mathbf a$.</li>
+<li>$\nabla_{\mathbf x}(\mathbf x^TA\mathbf x)=(A+A^T)\mathbf x$, which is $2A\mathbf x$ when $A$ is symmetric.</li>
+<li>$\nabla_{\mathbf w}\|X\mathbf w-\mathbf y\|^2=2X^T(X\mathbf w-\mathbf y)$. Setting it to zero gives the <b>normal equations</b> $X^TX\mathbf w=X^T\mathbf y$.</li>
+<li><b>Shape check:</b> the gradient of a scalar with respect to $\mathbf w\in\mathbb R^n$ is a vector in $\mathbb R^n$. If your shapes don't match, a transpose is missing.</li></ul></div>
+<div class="b how"><b class="t">Method · line of best fit $y\approx mx+c$</b><ol>
+<li>Compute the means $\bar x$ and $\bar y$.</li>
+<li>$S_{xy}=\sum(x_i-\bar x)(y_i-\bar y)$ and $S_{xx}=\sum(x_i-\bar x)^2$.</li>
+<li>$m=S_{xy}/S_{xx}$ and $c=\bar y-m\bar x$. Through the origin ($c=0$): $m=\frac{\sum x_iy_i}{\sum x_i^2}$.</li>
+<li><b>Check:</b> the residuals $y_i-(mx_i+c)$ sum to zero when there is an intercept.</li></ol></div>
+<div class="b how"><b class="t">Method · backpropagation by hand</b><ol>
+<li><b>Forward:</b> compute and record every intermediate value on the computational graph.</li>
+<li><b>Backward:</b> start with $\frac{\partial L}{\partial L}=1$. At each node, multiply the incoming gradient by the local derivative. Where a variable feeds several nodes, add the contributions.</li>
+<li>Useful local derivatives: $\sigma'(u)=\sigma(u)(1-\sigma(u))$, $\frac{d}{du}(u-y)^2=2(u-y)$, and $\frac{\partial}{\partial w}(wx)=x$.</li></ol></div>
+
+<h3 id="vec-problems">Worked problems <span class="ad c4">Practice</span></h3>
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 14.1</span>Fit $y\approx mx$ (through the origin) and then $y\approx mx+c$ to the points $(1,2)$, $(2,3)$, $(3,5)$.</p>
+<ol class="wp-steps">
+<li>Through the origin: $\sum x_iy_i=2+6+15=23$ and $\sum x_i^2=1+4+9=14$, so $m=\frac{23}{14}\approx1.643$.</li>
+<li>With an intercept: $\bar x=2$ and $\bar y=\frac{10}3$. The deviations are $x$: $-1,0,1$ and $y$: $-\frac43,-\frac13,\frac53$.</li>
+<li>$S_{xy}=\frac43+0+\frac53=3$ and $S_{xx}=1+0+1=2$, so $m=\frac32$.</li>
+<li>$c=\frac{10}3-\frac32\cdot2=\frac13$.</li>
+<li><b>Check:</b> the predictions $1.833, 3.333, 4.833$ give residuals $0.167,-0.333,0.167$, which sum to $0$. ✓</li></ol>
+<p class="wp-ans">$y=\frac{23}{14}x$; $\ y=1.5x+\frac13$.</p></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 14.2</span>Let $A=\begin{pmatrix}2&amp;1\\1&amp;3\end{pmatrix}$ and $f(\mathbf x)=\mathbf x^TA\mathbf x$. Find $\nabla f$ two ways.</p>
+<ol class="wp-steps">
+<li>Formula: $A$ is symmetric, so $\nabla f=2A\mathbf x=(4x+2y,\ 2x+6y)$.</li>
+<li>Expand: $f=2x^2+2xy+3y^2$, so $f_x=4x+2y$ and $f_y=2x+6y$. ✓</li>
+<li>The Hessian is $2A$. Its determinant is $4\cdot6-2^2=20\gt0$ and $f_{xx}=4\gt0$, so the origin is a minimum.</li></ol></div>
+
+<div class="wp"><p class="wp-q"><span class="wp-tag">Problem 14.3</span>A single neuron: $u=wx+b$, $z=\sigma(u)$, $L=(z-y)^2$. With $x=1$, $w=0.5$, $b=0$, $y=1$, find $\frac{\partial L}{\partial w}$ and do one gradient step with $\eta=1$.</p>
+<ol class="wp-steps">
+<li><b>Forward:</b> $u=0.5$, $z=\sigma(0.5)=\frac1{1+e^{-0.5}}\approx0.622459$, $L\approx0.142537$.</li>
+<li><b>Backward:</b> $\frac{\partial L}{\partial z}=2(z-y)\approx-0.755081$. $\frac{\partial z}{\partial u}=z(1-z)\approx0.235004$. $\frac{\partial u}{\partial w}=x=1$.</li>
+<li><b>Chain:</b> $\frac{\partial L}{\partial w}\approx-0.755081\times0.235004\times1\approx-0.177448$.</li>
+<li><b>Step:</b> $w\leftarrow0.5-1\cdot(-0.177448)=0.677448$. The new output is $\sigma(0.677)\approx0.663$, which is closer to the target 1.</li></ol>
+<p class="wp-ans">$\frac{\partial L}{\partial w}\approx-0.1774$; the new $w\approx0.6774$.</p></div>
+
+<h3 id="vec-faq">Common questions and mistakes <span class="ad c2">Watch out</span></h3>
+<details class="faq"><summary>Why do the normal equations have $X^T$ in them?</summary><div><p>$X\mathbf w-\mathbf y$ is a vector of residuals in $\mathbb R^m$ (one per data point). The gradient with respect to $\mathbf w\in\mathbb R^n$ has to live in $\mathbb R^n$, and $X^T$ (an $n\times m$ matrix) maps the residuals back there. Geometrically, at the optimum the residual is orthogonal to every column of $X$.</p></div></details>
+<div class="b warn"><b class="t">Common mistakes</b><ul>
+<li>Dropping the factor 2 from a squared loss. It doesn't change where the minimum is, but it does change the size of the gradient step.</li>
+<li>Writing $A\mathbf x$ instead of $(A+A^T)\mathbf x$ for a non-symmetric $A$.</li>
+<li>In backprop, forgetting to <i>add</i> the gradients when a variable feeds into several nodes.</li></ul></div>
 </section>
 
 <section class="ch" id="ch-epilogue" data-t="Epilogue">
@@ -1379,6 +2343,7 @@ $$\frac{dz}{dx}=\frac{dz}{dy}\cdot\frac{dy}{dx}=(\cos y)(3)=3\cos3x .$$
 </main></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="solve.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
